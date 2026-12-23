@@ -17,7 +17,7 @@
 
 export const AI_LABEL_TEXT = 'AI 生成';
 export const AI_LABEL_TITLE = '本条内容含有人工智能生成内容，请核实后使用';
-export const AI_COPY_NOTICE = '本内容含有 AI 生成内容，请核实后使用。';
+export const AI_COPY_NOTICE = '本内容可能含有 AI 生成内容，请核实后使用。';
 export const AI_EXPORT_NOTICE = '本文件含有 AI 生成内容（AI 生成），请核实后使用。';
 
 /**
@@ -45,8 +45,8 @@ export function stripAiCopyNotice(text: string): string {
   const value = String(text ?? '');
   if (!value.includes(AI_COPY_NOTICE)) return value;
   return value
-    .replace(/\n*——\s*本内容含有 AI 生成内容，请核实后使用。\s*$/g, '')
-    .replace(/本内容含有 AI 生成内容，请核实后使用。?/g, '')
+    .replace(/\n*——\s*本内容可能含有 AI 生成内容，请核实后使用。\s*$/g, '')
+    .replace(/本内容可能含有 AI 生成内容，请核实后使用。?/g, '')
     .replace(/\s+$/, '');
 }
 

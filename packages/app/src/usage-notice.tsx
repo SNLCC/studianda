@@ -162,7 +162,7 @@ export const USAGE_NOTICE_SECTIONS: UsageNoticeSection[] = [
     ],
     bullets: [
       '标识管理底线（适用于任何使用者）：不得恶意删除、篡改、伪造、隐匿已有的内容标识，也不得为他人实施上述行为提供工具或服务。勘读不提供去标识入口；已有第三方文件级 AIGC 标识原样保留，不覆盖、不追加第二份；纯用户内容不写 AIGC 元数据。',
-      '显式标识与复制：对话区每条回答（含流式生成中）显示「AI 生成」；机器译文标注「机器译文（AI 生成）」；AI 写入的笔记/批注显示「AI 生成」徽标。复制回答或选中的 AI 内容时，剪贴板文本末尾附带「本内容含有 AI 生成内容，请核实后使用」；用户自己写的内容不追加。',
+      '显式标识与复制：对话区每条回答（含流式生成中）显示「AI 生成」；机器译文标注「机器译文（AI 生成）」；AI 写入的笔记/批注显示「AI 生成」徽标。复制回答或选中的 AI 内容时，剪贴板文本末尾附带「本内容可能含有 AI 生成内容，请核实后使用」；用户自己写的内容不追加。',
       '导出与 AIGC 字段语义：含 AI 内容的 HTML 导出页头/文末有声明、AI 条目带「（AI 生成）」；带批注 PDF 在 AI 批注正文写「【AI 生成】」、在含 AI 批注的页角加「AI」角标，并在 HTML <meta name="AIGC"> 或 PDF Info AIGC 写项目自定义格式的 JSON（每个文件只写一份）。字段语义为项目自定义：ContentProducer/ContentPropagator 是本地导出工具 Studianda，ProduceID/PropagateID 是本次导出记录编号（每次导出重新生成，不是内容级唯一编号或上游生成任务编号），不构成官方认定；已有的第三方 AIGC 标识原样保留、不覆盖不追加。',
       '自定义披露分层：纯用户内容不写 AIGC 元数据，HTML 仍写 AI-Content-Disclosure（Level:"possible"、Checked:"container-metadata-only"）。含 AI 内容同时写自定义 AI-Content-Disclosure（Level:"ai-generated"、Checked:"app-origin-records"），用「属于 / 可能 / 疑似（suspected 预留，当前不自动写入）」三档区分；这是项目自定义字段，不替代任何强制性要求。',
       '原生稿件导出的 DOCX 不写 AI 标识或 AIGC 元数据；若本稿 AI 使用账本有有效记录，导出结果会提醒你同时导出并提交「AI 使用声明」（提醒不写入 DOCX）。',
