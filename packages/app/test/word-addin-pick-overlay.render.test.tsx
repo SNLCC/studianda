@@ -62,7 +62,7 @@ const documents = [
 const styles: CitationStyleOption[] = [
   {
     id: 'gbt-numeric',
-    title: 'GB/T  顺序编码制',
+    title: 'GB/T 顺序编码制',
     citationFormat: 'numeric',
     noteStyle: false,
     defaultLocale: 'zh-CN',
@@ -140,7 +140,7 @@ describe('Word 插入引用选择器（M3）', () => {
     expect(
       await screen.findByText('示例文献甲.pdf')
     ).toBeTruthy();
-    expect(screen.getAllByText('GB/T  顺序编码制').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('GB/T 顺序编码制').length).toBeGreaterThan(0);
     expect(screen.getAllByText('APA 第七版').length).toBeGreaterThan(0);
 
     fireEvent.click(screen.getByLabelText(/示例文献甲/));

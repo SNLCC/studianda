@@ -32238,7 +32238,7 @@ body:has(.kr-word-picker-window) #root {
   display: flex;
   flex-direction: column;
   gap: 5px;
-  width: min(330px, calc(100vw - 32px));
+  width: min(330px, calc(var(--kr-viewport-width, 100vw) - 32px));
   max-height: 300px;
   padding: 8px;
   border: 1px solid var(--kr-line-strong);
@@ -32493,7 +32493,7 @@ body:has(.kr-word-picker-window) #root {
 }
 .kr-agent-ref-dialog {
   width: min(620px, 96vw);
-  max-height: min(680px, calc(100vh - 40px));
+  max-height: min(680px, calc(var(--kr-viewport-height, 100vh) - 40px));
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -32800,7 +32800,7 @@ body:has(.kr-word-picker-window) #root {
 .kr-shelf__sidebar {
   flex: none;
   width: 220px;
-  max-height: calc(100vh - 260px);
+  max-height: calc(var(--kr-viewport-height, 100vh) - 260px);
   overflow: auto;
   padding: 8px;
   border: 1px solid var(--kr-line);
@@ -32983,7 +32983,7 @@ body:has(.kr-word-picker-window) #root {
 }
 .kr-shelf-shell .kr-shelf__sidebar {
   width: 224px;
-  max-height: calc(100vh - 280px);
+  max-height: calc(var(--kr-viewport-height, 100vh) - 280px);
 }
 .kr-shelf-toolbar {
   display: flex;
