@@ -1,0 +1,51 @@
+{
+    "note":  "随仓库 vendor 的 CSL locale（不运行时联网下载），所有 XML 均为所钉官方提交的历史字节，未修改。不内置引用样式；用户导入的样式由用户自行提供。改 locale 必须同时更新 sha256、commit/path、署名及 legal/ 记录，并重跑 scripts/build-csl-assets.mjs 生成 assets.generated.ts。",
+    "license":  "CC-BY-SA-3.0",
+    "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0/",
+    "cslProject":  {
+                       "name":  "Citation Style Language (CSL)",
+                       "url":  "https://citationstyles.org/",
+                       "attribution":  "本软件仅保留 Citation Style Language（CSL）项目的 locale，来源见所列官方仓库；本项目未修改 XML，译者署名见 legal/csl/README.md。引用样式由用户自行导入，不随包分发。"
+                   },
+    "localesRepo":  "https://github.com/citation-style-language/locales",
+    "localesCommit":  "1d8cae8dcf374f0afc637d4b2085ccba99efde97",
+    "locales":  [
+                    {
+                        "lang":  "zh-CN",
+                        "file":  "locales-zh-CN.xml",
+                        "sha256":  "95cebc667f2da8fb5b9864e49941e3f867d59f79feba929bc58e8ed6bfd4d582",
+                        "source":  "https://raw.githubusercontent.com/citation-style-language/locales/1d8cae8dcf374f0afc637d4b2085ccba99efde97/locales-zh-CN.xml",
+                        "repository":  "https://github.com/citation-style-language/locales",
+                        "commit":  "1d8cae8dcf374f0afc637d4b2085ccba99efde97",
+                        "upstreamPath":  "locales-zh-CN.xml",
+                        "upstreamUpdated":  "2025-10-16T11:24:00+08:00",
+                        "modified":  false,
+                        "translators":  [
+                                            "rongls",
+                                            "sati-bodhi",
+                                            "Heromyth",
+                                            "Zeping Lee",
+                                            "韩小土",
+                                            "韩敏义"
+                                        ]
+                    },
+                    {
+                        "lang":  "en-US",
+                        "file":  "locales-en-US.xml",
+                        "sha256":  "ac864c7c21166b4390d82c31792cdc509400727fa0060b43d8aa17e07f9cb079",
+                        "source":  "https://raw.githubusercontent.com/citation-style-language/locales/1d8cae8dcf374f0afc637d4b2085ccba99efde97/locales-en-US.xml",
+                        "repository":  "https://github.com/citation-style-language/locales",
+                        "commit":  "1d8cae8dcf374f0afc637d4b2085ccba99efde97",
+                        "upstreamPath":  "locales-en-US.xml",
+                        "upstreamUpdated":  "2026-01-10T00:00:00+00:00",
+                        "modified":  false,
+                        "translators":  [
+                                            "Andrew Dunning",
+                                            "Sebastian Karcher",
+                                            "Rintze M. Zelle",
+                                            "Denis Meier",
+                                            "Brenton M. Wiernik"
+                                        ]
+                    }
+                ]
+}

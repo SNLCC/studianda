@@ -1,0 +1,85 @@
+node_modules/
+
+# 内部合规/方案文档：只在本地保留，不进入公开仓库
+internal-docs/
+dist/
+out/
+*.log
+.DS_Store
+*.local
+coverage/
+.vite/
+.pnpm-store/
+*.tsbuildinfo
+release/
+# 临时/备用 release 输出目录（本地验证用；不提交）
+apps/desktop/release-*/
+__pycache__/
+*.pyc
+
+# 本地开发与证据（不发布）
+dev-notes/
+修改建议.txt
+测试用pdf.pdf
+
+# 本机环境与数据文件
+.env
+.env.*
+secrets.json
+runtime.json
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.pem
+*.key
+*.p12
+*.pfx
+.vscode/
+.idea/
+
+# OCR 模型不随仓库分发
+ocr-tessdata/
+*.traineddata
+
+# 生成物
+.font-build-cache/
+studianda-src.zip
+
+# local UI preview harnesses (mock data only; never commit or package)
+.preview-*/
+
+# build artifacts (woff2/brotli compile objects)
+*.obj
+
+# E2E screenshots 与本地验证产物
+artifacts
+
+# Word 加载项构建日志不提交。Studianda.dotm 由 build.ps1 生成，
+# 但生成依赖本机 Microsoft Word，CI 无法重建，因此保留已构建模板供打包分发。
+apps/desktop/word-addin/build.log
+
+# Word add-in README: internal only, kept in internal-docs/word-addin/ (never publish)
+apps/desktop/word-addin/README.md
+
+# Testing doc: internal only (moved to internal-docs/TESTING.md)
+docs/TESTING.md
+
+# Agent prompt doc: internal only (moved to internal-docs/word-addin/agent-prompts.md)
+docs/word-addin/agent-prompts.md
+
+# Word-addin MCP/schema docs + WORK-VERSIONS: internal only (moved to internal-docs/)
+docs/word-addin/mcp-server.md
+docs/word-addin/typeset-template-schema.md
+docs/word-addin/typeset-profile-schema.md
+docs/WORK-VERSIONS.md
+
+# local temp artifacts (test exports, screenshots, logs): never commit
+tmp/
+artifacts/
+
+/.tmp-*
+
+# Test PDFs are rebuilt from committed generator scripts before each core test run; never commit them.
+packages/core/test/fixtures/sample-paper.pdf
+packages/core/test/fixtures/two-column-paper.pdf

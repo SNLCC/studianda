@@ -1,0 +1,128 @@
+{
+  "global-keydown": [
+    {
+      "file": "packages/ui/src/host-scope.ts",
+      "reason": "唯一允许注册全局 keydown 的宿主作用域实现；共享组件必须经 onHostKeyDown。"
+    }
+  ],
+  "asset-url-literal": [
+    {
+      "file": "packages/app/src/StudiandaApp.tsx",
+      "value": "studianda-asset://app/",
+      "reason": "PDF.js 资源基址的桌面分支；待宿主提供 base URL 能力后移除。"
+    },
+    {
+      "file": "packages/ui/src/MarkdownContent.tsx",
+      "value": "studianda-asset:",
+      "reason": "笔记附件 URL 前缀，用于渲染与点击判定，不是宿主判断。"
+    }
+  ],
+  "required-capability": [],
+  "host-import": [
+    {
+      "file": "packages/agent-bridge/src/client.ts",
+      "value": "node:fs",
+      "reason": "MCP bridge 是宿主侧 stdio 进程，读取 runtime.json/审计日志；不进入渲染层。"
+    },
+    {
+      "file": "packages/agent-bridge/src/client.ts",
+      "value": "node:path",
+      "reason": "MCP bridge 解析数据目录；仅宿主侧。"
+    },
+    {
+      "file": "packages/agent-bridge/src/index.ts",
+      "value": "node:readline",
+      "reason": "MCP bridge 使用 readline 处理 stdio 行协议；仅宿主侧。"
+    },
+    {
+      "file": "packages/agent-core/src/scope.ts",
+      "value": "node:crypto",
+      "reason": "scope 请求 id 使用 randomUUID；agent-core 由 Core/宿主侧调用，不进入渲染层。"
+    },
+    {
+      "file": "packages/agent-pi/src/install.ts",
+      "value": "node:child_process",
+      "reason": "PI 官方包安装校验与 RPC sidecar 需要启动子进程；仅宿主侧。"
+    },
+    {
+      "file": "packages/agent-pi/src/install.ts",
+      "value": "node:crypto",
+      "reason": "校验 PI npm tarball 的官方 sha512 integrity。"
+    },
+    {
+      "file": "packages/agent-pi/src/install.ts",
+      "value": "node:fs",
+      "reason": "把 PI 安装到 app-owned agents/pi，并读取 manifest。"
+    },
+    {
+      "file": "packages/agent-pi/src/install.ts",
+      "value": "node:os",
+      "reason": "PI 安装使用系统临时目录做原子解压。"
+    },
+    {
+      "file": "packages/agent-pi/src/install.ts",
+      "value": "node:path",
+      "reason": "构造 app-owned PI 安装路径。"
+    },
+    {
+      "file": "packages/agent-pi/src/rpc.ts",
+      "value": "node:child_process",
+      "reason": "PI RPC sidecar 子进程；仅宿主侧。"
+    },
+    {
+      "file": "packages/agent-pi/src/configure.ts",
+      "value": "node:fs",
+      "reason": "在 app-owned PI agent dir 写 models.json/mcp.json；仅宿主侧，不进入渲染层。"
+    },
+    {
+      "file": "packages/agent-pi/src/configure.ts",
+      "value": "node:path",
+      "reason": "在 app-owned PI agent dir 写 models.json/mcp.json；仅宿主侧，不进入渲染层。"
+    },
+    {
+      "file": "packages/agent-pi/src/configure.ts",
+      "value": "node:module",
+      "reason": "createRequire 仅用于在宿主侧解析 jiti/package.json 的依赖路径；PI 配置由宿主进程写入，不进入渲染层。"
+    },
+    {
+      "file": "packages/agent-bridge/src/attachment.ts",
+      "value": "node:fs",
+      "reason": "MCP bridge 的 word_addin / typeset 工具把附件 base64 落到临时文件后交给 Core 导入/解析；仅宿主侧 stdio 进程使用，不进入渲染层。"
+    },
+    {
+      "file": "packages/agent-bridge/src/attachment.ts",
+      "value": "node:os",
+      "reason": "MCP bridge 的 word_addin / typeset 工具把附件 base64 落到临时文件后交给 Core 导入/解析；仅宿主侧 stdio 进程使用，不进入渲染层。"
+    },
+    {
+      "file": "packages/agent-bridge/src/attachment.ts",
+      "value": "node:path",
+      "reason": "MCP bridge 的 word_addin / typeset 工具把附件 base64 落到临时文件后交给 Core 导入/解析；仅宿主侧 stdio 进程使用，不进入渲染层。"
+    },
+    {
+      "file": "packages/agent-bridge/src/files.ts",
+      "value": "node:fs",
+      "reason": "MCP bridge 的 files 工具读写会话工作区与聊天附件（仅内置助手可用），只在本机 stdio 进程内，不进渲染层。"
+    },
+    {
+      "file": "packages/agent-bridge/src/files.ts",
+      "value": "node:path",
+      "reason": "同上：工作区路径拼接与越界判定，仅宿主侧。"
+    },
+    {
+      "file": "packages/agent-bridge/src/index.ts",
+      "value": "node:path",
+      "reason": "bridge 入口解析数据目录 / runtime.json 路径，仅宿主侧。"
+    },
+    {
+      "file": "packages/agent-bridge/src/word-addin.ts",
+      "value": "node:fs",
+      "reason": "Word 加载项工具读取本机模板与 CSL 文件做导入，仅宿主侧 stdio 进程。"
+    },
+    {
+      "file": "packages/agent-bridge/src/word-addin.ts",
+      "value": "node:path",
+      "reason": "同上：模板路径拼接，仅宿主侧。"
+    }
+  ]
+}

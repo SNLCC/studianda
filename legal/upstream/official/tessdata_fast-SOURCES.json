@@ -1,0 +1,24 @@
+{
+  "component": "tesseract-ocr/tessdata_fast language models",
+  "officialRepository": "https://github.com/tesseract-ocr/tessdata_fast",
+  "officialRawUrl": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/<language>.traineddata",
+  "fallbackApiUrl": "https://api.github.com/repos/tesseract-ocr/tessdata_fast/contents/<language>.traineddata?ref=main",
+  "license": "Apache-2.0",
+  "licenseFile": "upstream/Tesseract-tessdata-APACHE-2.0.txt",
+  "licenseOfficialUrl": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/LICENSE",
+  "licenseSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "fetchedAt": "2026-11-18T00:16:00.000Z",
+  "distribution": "not bundled; downloaded only after an explicit user action, initially stored under <dataDir>/ocr-tessdata/langs/; after first OCR, tesseract.js also writes a runtime cache at <dataDir>/ocr-tessdata/<language>.traineddata",
+  "privacyNotice": "Each download first requests metadata from api.github.com and then the model from raw.githubusercontent.com (fallback: api.github.com). GitHub can observe the IP address, request time, User-Agent and selected language code; no document, page image or note is uploaded.",
+  "notes": [
+    "Language data is not included in the source repository, app.asar, or the NSIS installer.",
+    "The official raw URL and the GitHub Contents API both point to the same repository and file.",
+    "No third-party mirror is used as a default download source.",
+    "The download is initiated only by an explicit user action; Studianda does not redistribute the traineddata files.",
+    "Per-language file SHA-256 values are not recorded here; the license text hash is recorded above.",
+    "Language data versions are not pinned (the upstream repository updates models over time).",
+    "Before installing, the app requests the GitHub Contents API metadata (size and git blob sha) for the same file and compares it with the downloaded bytes when metadata is reachable; otherwise it falls back to a check that the file is at least 100,000 bytes (decimal, about 97.7 KiB). No static per-language SHA-256 list is maintained.",
+    "Only newly downloaded bytes are checked. An existing file of at least 100,000 bytes is reported as installed without re-hashing or re-downloading; this is not a repair mechanism for a corrupted local cache.",
+    "After first OCR, tesseract.js may write and preferentially read a second cache copy in <dataDir>/ocr-tessdata/ (the parent of the download directory). Removing the entire data directory or ocr-tessdata/ removes both; removing only langs/ may leave the parent cache behind."
+  ]
+}

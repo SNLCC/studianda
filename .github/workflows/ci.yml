@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    # 桌面目标是 Windows，用同平台跑构建，避免路径/大小写/node:sqlite 差异漏检。
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10.30.3
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+      # check:legal 用 Python/fontTools 读取 woff2 的 name 表（字体子集化合规校验），
+      # 并用 brotli 解压 WOFF2；缺这两个包时 pnpm verify 会明确失败而不是静默跳过。
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check fonttools brotli
+      - run: pnpm install --frozen-lockfile
+      # 打包期会改写 electron-builder 的 NSIS 模板（去掉 WinShell 调用）；
+      # 先在 CI 验证 node_modules 里的模板可写，避免到 release 才暴露只读/硬链接问题。
+      - run: pnpm patch:nsis
+      # 单一入口：本地与 CI 跑完全相同的检查，避免两边行为不一致。
+      - run: pnpm verify

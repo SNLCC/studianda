@@ -1,0 +1,53 @@
+{
+  "name": "studianda",
+  "private": true,
+  "version": "0.1.64",
+  "description": "勘读 Studianda — 一站式人文社科学术空间（Electron + Node/TypeScript Core）",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.30.3",
+  "scripts": {
+    "build": "pnpm --filter @studianda/shared build && pnpm --filter @studianda/agent-runtime build && pnpm --filter @studianda/agent-core build && pnpm --filter @studianda/agent-bridge build && pnpm --filter @studianda/agent-pi build && pnpm --filter @studianda/host build && pnpm --filter @studianda/ui build && pnpm --filter @studianda/api-client build && pnpm --filter @studianda/app build && pnpm --filter @studianda/core build && pnpm --filter @studianda/desktop build",
+    "build:core": "pnpm --filter @studianda/shared build && pnpm --filter @studianda/core build",
+    "dev": "pnpm build:core && pnpm --filter @studianda/desktop dev",
+    "dev:core": "pnpm --filter @studianda/core dev",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "verify": "pnpm typecheck && pnpm test && pnpm check:contract && pnpm check:agent-coverage && pnpm check:host && pnpm check:ui && pnpm check:telemetry && pnpm check:governance && pnpm check:legal && pnpm check:agent-terms && pnpm check:license-sources && pnpm build && pnpm eval:answer-contract",
+    "check:telemetry": "node scripts/check-telemetry.mjs",
+    "check:governance": "node scripts/check-governance.mjs",
+    "check:host": "node scripts/check-host-boundary.mjs",
+    "check:legal": "node scripts/audit-legal-completeness.mjs",
+    "check:agent-terms": "node scripts/check-agent-terms.mjs",
+    "check:electron-dist": "node scripts/verify-electron-dist.mjs",
+    "patch:nsis": "node scripts/patch-nsis-templates.mjs",
+    "export:source": "git archive --format=zip --output=studianda-src.zip HEAD",
+    "check:contract": "node scripts/check-contract.mjs",
+    "check:agent-coverage": "pnpm --filter @studianda/shared build && pnpm --filter @studianda/agent-bridge exec vitest run test/agent-coverage.test.ts",
+    "check:ui": "pnpm --filter @studianda/ui build && node scripts/check-ui-consumable.mjs",
+    "check:license-sources": "node scripts/check-license-sources.mjs",
+    "check:version": "node scripts/check-version.mjs",
+    "bump": "node scripts/bump-version.mjs",
+    "package": "node scripts/package.mjs",
+    "test": "pnpm --filter @studianda/shared build && pnpm --filter @studianda/agent-runtime build && pnpm --filter @studianda/agent-runtime test && pnpm --filter @studianda/agent-core test && pnpm --filter @studianda/agent-bridge test && pnpm --filter @studianda/agent-pi test && pnpm --filter @studianda/host build && pnpm --filter @studianda/ui build && pnpm --filter @studianda/core test && pnpm --filter @studianda/ui test && pnpm --filter @studianda/api-client build && pnpm --filter @studianda/app test",
+    "legal:generate": "node scripts/audit-packaged-legal.mjs",
+    "legal:registry": "node scripts/audit-registry-licenses.mjs",
+    "legal:upstream": "node scripts/audit-upstream-licenses.mjs",
+    "legal:canvas": "node scripts/audit-napi-canvas-sbom.mjs",
+    "eval:answer-contract": "node scripts/eval-answer-contract.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0"
+  },
+  "pnpm": {
+    "supportedArchitectures": {
+      "os": [
+        "win32"
+      ],
+      "cpu": [
+        "x64"
+      ]
+    }
+  }
+}

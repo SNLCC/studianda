@@ -1,0 +1,44 @@
+{
+  "missing": [],
+  "exempt": {
+    "desktop-only": {
+      "label": "桌面进程专用：禁止客户端封装",
+      "description": "密钥只走 Electron safeStorage + IPC，api-client 永不封装这三个接口；桌面主进程需要时直连本机 HTTP（本机推送/删除），不属于共享客户端契约。",
+      "entries": [
+        "GET /api/v1/secrets/status",
+        "POST /api/v1/secrets",
+        "DELETE /api/v1/secrets/:p"
+      ]
+    },
+  "binary-download": {
+   "label": "二进制下载：客户端不封装",
+   "description": "模板/附件导出走浏览器或桌面进程下载，api-client 只需 JSON 契约，不封装二进制流接口。",
+   "entries": [
+    "GET /api/v1/typeset/templates/:p/file"
+   ]
+  },
+  "agent-task-worker": {
+   "label": "Agent 任务 worker：内部调用，不经 api-client",
+   "description": "后台 Agent 任务由桌面主进程的 task worker 直接调 Core HTTP（认领/进度/完成），agent 侧则由 bridge 的 jobs 工具自行调用；两者都不是共享 UI 客户端契约，因此 api-client 不封装。",
+   "entries": [
+    "GET /api/v1/agent/tasks/:p",
+    "POST /api/v1/agent/tasks",
+    "POST /api/v1/agent/tasks/:p/finish",
+    "POST /api/v1/agent/tasks/:p/progress",
+    "POST /api/v1/agent/tasks/claim"
+   ]
+  }
+ },
+  "reason": {
+    "GET /api/v1/secrets/status": "桌面进程专用：禁止客户端封装。桌面主进程用 Electron safeStorage 管理密钥，通过 IPC 读取状态，不经 api-client。",
+    "POST /api/v1/secrets": "桌面进程专用：禁止客户端封装。桌面主进程启动 Core 后经本机 HTTP 推送解密后的密钥；密钥只走 safeStorage + IPC。",
+    "DELETE /api/v1/secrets/:p": "桌面进程专用：禁止客户端封装。桌面主进程直接删除 safeStorage 中的条目，不经 Core，也不由 api-client 封装。",
+  "GET /api/v1/typeset/templates/:p/file": "二进制下载：模板原件副本导出/备份用，由桌面进程或浏览器直接请求，不经 api-client。"
+  ,
+  "GET /api/v1/agent/tasks/:p": "Agent 任务 worker：桌面主进程查询任务详情，不经 api-client。",
+  "POST /api/v1/agent/tasks": "Agent 任务 worker：由工具 jobs.start 或桌面侧入队，不经 api-client。",
+  "POST /api/v1/agent/tasks/:p/finish": "Agent 任务 worker：任务进程完成时回调，不经 api-client。",
+  "POST /api/v1/agent/tasks/:p/progress": "Agent 任务 worker：任务进程上报进度，不经 api-client。",
+  "POST /api/v1/agent/tasks/claim": "Agent 任务 worker：桌面主进程认领待跑任务，不经 api-client。"
+ }
+}

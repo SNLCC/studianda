@@ -1,0 +1,10 @@
+Studianda（勘读）
+Copyright 2026 Studianda contributors
+
+Third-party components, the bundled fonts, the PDF.js resources, the installer
+plug-ins and the Electron runtime files are NOT covered by the Apache License
+2.0; each remains under its own license. See legal/THIRD-PARTY.md,
+legal/COMPATIBILITY.md and legal/fonts.json. The bundled fonts are licensed
+under the SIL Open Font License 1.1 and are not part of the project's own work.
+
+The project name and icon identify this project; see legal/BRAND.md.

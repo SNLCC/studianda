@@ -1,0 +1,166 @@
+{
+  "note": "本项目五族定制随包字体的许可清单（9 个界面/导出 woff2）；不是安装包内全部字体程序的穷尽清单：pdfjs-dist 自带、未修改未改名的 10 个 Foxit 标准字体另见 legal/font-licenses/README.md §1.1 与 pdfjs-dist 的 LICENSE_FOXIT，不适用 OFL。woff2 由 scripts/build-fonts.py 的实例化/子集化/改名流程生成；字体二进制导出后使用 wawoff2 2.0.1（WebAssembly）压缩。manifest 记录文件、字节数、sha256；本文件记录来源、许可、版权与 OFL Modified Version 状态；copyright 字段必须逐字等于字体二进制 name 表 ID 0。Noto 系保留上游内部 nameID 3（拉丁字体还含 ID25），它们不是 OFL §3 的用户可见主字体名；旧版无运行时使用方的 StudiandaWatermark.ttf 已移除。详见 legal/font-licenses/README.md。",
+  "generatedBy": "scripts/build-fonts.py（实例化/子集化/改名）+ wawoff2 2.0.1（WOFF2 压缩）",
+  "fonts": [
+    {
+      "id": "noto-serif-cjk-sc",
+      "name": "Noto Serif CJK SC",
+      "alias": "Studianda Serif",
+      "weights": [
+        400,
+        600
+      ],
+      "version": "2.003",
+      "upstream": "https://github.com/notofonts/noto-cjk/releases",
+      "sourceFile": "Variable/TTF/NotoSerifCJKsc-VF.ttf",
+      "sourceSha256": "DBF8AC0523DC19FA6294C52CE127A81C1B5B43DDC2E0915942BFD50AA58F4C53",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "legal/font-licenses/NotoSerifCJK-OFL-1.1.txt",
+      "copyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+      "copyrightSource": "name table ID 0 of StudiandaSerifSC-Regular.woff2, StudiandaSerifSC-SemiBold.woff2",
+      "additionalPermission": null,
+      "reservedFontName": null,
+      "renamed": true,
+      "files": [
+        "packages/ui/src/styles/assets/fonts/StudiandaSerifSC-Regular.woff2",
+        "packages/ui/src/styles/assets/fonts/StudiandaSerifSC-SemiBold.woff2"
+      ],
+      "licenseOfficialUrl": "https://github.com/notofonts/noto-cjk/blob/main/Serif/LICENSE",
+      "licenseOfficialSha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "licenseVerifiedAt": "2026-11-27",
+      "modified": true,
+      "modificationNote": "OFL Modified Version：变量字体实例化、子集化、转 WOFF2；主字体名改为 Studianda 系列，保留原版权行与 OFL 1.1。"
+    },
+    {
+      "id": "noto-sans-cjk-sc",
+      "name": "Noto Sans CJK SC",
+      "alias": "Studianda Sans",
+      "weights": [
+        400,
+        500
+      ],
+      "version": "2.004",
+      "upstream": "https://github.com/notofonts/noto-cjk/releases",
+      "sourceFile": "Variable/TTF/NotoSansCJKsc-VF.ttf",
+      "sourceSha256": "990C807E79C25662A5A9ECF7F971BAEB2BF2EAB9A559E5ECF15CDFDB8561D21F",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "legal/font-licenses/NotoSansCJK-OFL-1.1.txt",
+      "copyright": "© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+      "copyrightSource": "name table ID 0 of StudiandaSansSC-Regular.woff2, StudiandaSansSC-Medium.woff2",
+      "additionalPermission": null,
+      "reservedFontName": "Source",
+      "renamed": true,
+      "files": [
+        "packages/ui/src/styles/assets/fonts/StudiandaSansSC-Regular.woff2",
+        "packages/ui/src/styles/assets/fonts/StudiandaSansSC-Medium.woff2"
+      ],
+      "licenseOfficialUrl": "https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE",
+      "licenseOfficialSha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "licenseVerifiedAt": "2026-11-27",
+      "modified": true,
+      "modificationNote": "OFL Modified Version：变量字体实例化、子集化、转 WOFF2；主字体名改为 Studianda 系列，保留原版权行与 OFL 1.1。"
+    },
+    {
+      "id": "lxgw-wenkai-gb",
+      "name": "LXGW WenKai GB（霞鹜文楷 GB）",
+      "alias": "Studianda Kai",
+      "weights": [
+        400
+      ],
+      "version": "1.530",
+      "upstream": "https://github.com/lxgw/LxgwWenKaiGB/releases",
+      "sourceFile": "LxgwWenkaiGB-1.530/fonts/TTF/LXGWWenKaiGB-Regular.ttf",
+      "sourceSha256": "5561D48097D92E5AB99FE7B1459D381BBCDFF533BFC479207B089C6860C3990E",
+      "upstreamName": "LXGW WenKai GB（霞鹜文楷 GB）",
+      "upstreamAuthor": "LXGW (@lxgw)，基于 Fontworks / Monotype KK 的 Klee One",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "legal/font-licenses/LXGWWenKaiGB-OFL-1.1.txt",
+      "copyright": "Copyright 2022-2026 LXGW (https://github.com/lxgw/LxgwWenKaiGB), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'.\nCopyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)",
+      "copyrightSource": "name table ID 0 of StudiandaKaiSC-Regular.woff2",
+      "additionalPermission": {
+        "present": true,
+        "text": "The Reserved Font Names '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW' may continue to be used in Modified Versions recompiled from the Original Version, without modifications to the font source code; or in Modified Versions subsetted or converted to other formats (e.g., WOFF/WOFF2) solely for web font delivery, provided such Modified Versions are not made available as installable desktop fonts (e.g., on mainstream platforms like Google Fonts, or third-party non-commercial platforms recognized by the author @lxgw; other web font platforms please contact the author @lxgw for confirmation).",
+        "condition": "该附加许可允许在子集化/转格式的修改版中继续使用保留名，前提是这些修改版不得作为可安装桌面字体提供。",
+        "compliance": "本项目已按 OFL §3 将家族名改为 Studianda Kai（name ID 1/3/4/6 见上），因此不依赖该附加许可；随包 woff2 只经 CSS @font-face 在应用内加载，不提供字体安装功能，也不作为可安装桌面字体分发。",
+        "redistributorNote": "再分发者不要把 app.asar 内的 Kai woff2 解出后转成可安装字体对外提供。"
+      },
+      "reservedFontName": "霞鹜 / 霞鶩 / 落霞孤鹜 / 落霞孤鶩 / LXGW",
+      "renamed": true,
+      "renameNote": "子集化与格式转换构成 OFL 定义的 Modified Version；原家族名含保留名 LXGW，故按 OFL 第 3 条改为 Studianda Kai。版权声明、作者与许可字段原样保留。",
+      "files": [
+        "packages/ui/src/styles/assets/fonts/StudiandaKaiSC-Regular.woff2"
+      ],
+      "licenseOfficialUrl": "https://github.com/lxgw/LxgwWenKaiGB/blob/main/OFL.txt",
+      "licenseOfficialSha256": "a8aa32c38a3402ba4e40fb6d39c913300dd4a0336290dce5c14e3a2f9308d092",
+      "licenseVerifiedAt": "2026-11-27",
+      "modified": true,
+      "modificationNote": "OFL Modified Version：GB2312 子集化、转 WOFF2；主字体名改为 Studianda Kai，保留原版权行与 OFL 1.1（含附加许可记录）。"
+    },
+    {
+      "id": "noto-serif-latin",
+      "name": "Noto Serif",
+      "alias": "Studianda Serif Latin",
+      "role": "拉丁伴随字体（独立族名）：只覆盖 CJK 版缺失的拉丁扩展 / IPA / 组合符号 / 希腊 / 西里尔 / 上下标，通过 unicode-range 局部生效",
+      "weights": [
+        400,
+        600
+      ],
+      "version": "2.015",
+      "upstream": "https://github.com/notofonts/latin-greek-cyrillic",
+      "sourceFile": "NotoSerif-VF.ttf",
+      "sourceSha256": "4D8E6761424656867019081A1A01336F3CB086982682698714054FC33F782713",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "legal/font-licenses/NotoLatin-OFL-1.1.txt",
+      "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "copyrightSource": "name table ID 0 of StudiandaSerifLatin-Regular.woff2, StudiandaSerifLatin-SemiBold.woff2",
+      "additionalPermission": null,
+      "reservedFontName": null,
+      "renamed": true,
+      "files": [
+        "packages/ui/src/styles/assets/fonts/StudiandaSerifLatin-Regular.woff2",
+        "packages/ui/src/styles/assets/fonts/StudiandaSerifLatin-SemiBold.woff2"
+      ],
+      "licenseOfficialUrl": "https://github.com/notofonts/latin-greek-cyrillic/blob/main/OFL.txt",
+      "licenseOfficialSha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "licenseVerifiedAt": "2026-11-27",
+      "modified": true,
+      "modificationNote": "OFL Modified Version：变量字体实例化、子集化、转 WOFF2；主字体名改为 Studianda 系列，保留原版权行与 OFL 1.1。"
+    },
+    {
+      "id": "noto-sans-latin",
+      "name": "Noto Sans",
+      "alias": "Studianda Sans Latin",
+      "role": "拉丁伴随字体（独立族名）：同上，与无衬线界面字体配对",
+      "weights": [
+        400,
+        500
+      ],
+      "version": "2.015",
+      "upstream": "https://github.com/notofonts/latin-greek-cyrillic",
+      "sourceFile": "NotoSans-VF.ttf",
+      "sourceSha256": "BFB7BB691513F12E734DC346C03A03F784912432D7E3FA8E56EFCF906FE86B3D",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "legal/font-licenses/NotoLatin-OFL-1.1.txt",
+      "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "copyrightSource": "name table ID 0 of StudiandaSansLatin-Regular.woff2, StudiandaSansLatin-Medium.woff2",
+      "additionalPermission": null,
+      "reservedFontName": null,
+      "renamed": true,
+      "files": [
+        "packages/ui/src/styles/assets/fonts/StudiandaSansLatin-Regular.woff2",
+        "packages/ui/src/styles/assets/fonts/StudiandaSansLatin-Medium.woff2"
+      ],
+      "licenseOfficialUrl": "https://github.com/notofonts/latin-greek-cyrillic/blob/main/OFL.txt",
+      "licenseOfficialSha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "licenseVerifiedAt": "2026-11-27",
+      "modified": true,
+      "modificationNote": "OFL Modified Version：变量字体实例化、子集化、转 WOFF2；主字体名改为 Studianda 系列，保留原版权行与 OFL 1.1。"
+    }
+  ],
+  "coverage": {
+    "serifSans": "CJK 字体取上游 Noto CJK 源字体的全部 cmap 码位（并非 Unicode 全量；扩展 B 仅约 2 千字，扩展 G/H/I 基本未覆盖），用于承载用户输入与 AI 回答文本",
+    "latinCompanion": "Noto Serif / Noto Sans（latin-greek-cyrillic）完整上游 cmap；通过 CSS unicode-range 优先用于拉丁扩展、IPA、组合附加符号、希腊（含 Greek Extended）、西里尔（含扩展 A/B/C）、拉丁扩展 E/F/G 等；通用标点仍留在 CJK 字体以保持中文标点宽度",
+    "kai": "GB2312 + 常用符号块；仅用于固定装饰文案，缺字时回退到 Studianda Serif（仍在随包字体链内）",
+    "knownFallback": "随包字体未覆盖的 emoji（彩色字形）、CJK 扩展 G/H/I 等极罕字、阿拉伯/希伯来/印度系/泰/藏文等未随包的文字系统，以及部分数学/符号扩展仍会回退到系统字体；这属于渲染使用，不构成字体随包分发"
+  }
+}

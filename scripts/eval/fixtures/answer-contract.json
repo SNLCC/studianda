@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "note": "Phase 5.2 回答契约固定样例；不调模型，核验器可直接复现。",
+  "cases": [
+    {
+      "name": "引文齐全：文献事实有句后锚点",
+      "answer": "示例合成数据：共 128 条测试记录，来自三处模拟来源[[cite:a1]]。\n\n**补充 · 非文献内容**\n这类研究常见局限包括样本代表性有限，外推时需要谨慎。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1",
+          "lineStart": 2,
+          "lineEnd": 2
+        }
+      ],
+      "pageTexts": {
+        "d1:2": "摘要\n示例合成数据：共 128 条测试记录，来自三处模拟来源，覆盖三地。"
+      },
+      "expect": {
+        "violations": [],
+        "citationCoverage": 1,
+        "anchorResolveRate": 1,
+        "lineHitRate": 1,
+        "semanticSupportRate": 1
+      },
+      "pageLines": {
+        "d1:2": [
+          "摘要",
+          "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "覆盖三地。"
+        ]
+      },
+      "semanticSupport": "rules"
+    },
+    {
+      "name": "漏引用：文献事实句没有锚点",
+      "answer": "示例合成数据：共 128 条测试记录，来自三处模拟来源。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1"
+        }
+      ],
+      "expect": {
+        "violations": [
+          "uncited_fact"
+        ]
+      }
+    },
+    {
+      "name": "未解析锚点：模型引用了不存在的 anchorId",
+      "answer": "示例合成数据：共 128 条测试记录，来自三处模拟来源[[cite:zzz]]。",
+      "citations": [],
+      "expect": {
+        "violations": [
+          "unresolved_anchor"
+        ],
+        "anchorResolveRate": 0
+      }
+    },
+    {
+      "name": "原文已变更：锚点还在但引文不在当前页",
+      "answer": "示例合成数据：共 128 条测试记录，来自三处模拟来源[[cite:a1]]。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1"
+        }
+      ],
+      "pageTexts": {
+        "d1:2": "这一页的正文已经改过。"
+      },
+      "expect": {
+        "violations": [
+          "source_changed"
+        ]
+      }
+    },
+    {
+      "name": "引用位置错误：标记落在句中而不是句末",
+      "answer": "示例[[cite:a1]]合成数据：共 128 条测试记录，来自三处模拟来源。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1"
+        }
+      ],
+      "expect": {
+        "violations": [
+          "misplaced_anchor"
+        ]
+      }
+    },
+    {
+      "name": "补充内容已标识：不要求锚点",
+      "answer": "示例合成数据：共 128 条测试记录，来自三处模拟来源[[cite:a1]]。\n\n**补充 · 非文献内容**\n这类研究常见局限包括便利抽样、自选择偏差与横断面设计限制。\n\n**建议**\n可以先核对方法部分的抽样描述。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1"
+        }
+      ],
+      "expect": {
+        "violations": []
+      }
+    },
+    {
+      "name": "auto 模式缺少隐藏判定标记",
+      "answer": "示例合成数据：共 128 条测试记录，来自三处模拟来源[[cite:a1]]。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1"
+        }
+      ],
+      "requireAutoModeMarker": true,
+      "expect": {
+        "violations": [
+          "missing_auto_mode_marker"
+        ]
+      }
+    },
+    {
+      "name": "auto 模式带判定标记：通过并解析出模式",
+      "answer": "<!--studianda-mode:source-first:问题指向文献-->\n示例合成数据：共 128 条测试记录，来自三处模拟来源[[cite:a1]]。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1"
+        }
+      ],
+      "requireAutoModeMarker": true,
+      "expect": {
+        "violations": [],
+        "autoMode": "source-first"
+      }
+    },
+    {
+      "name": "行号与引文不一致：lineStart/lineEnd 指错行",
+      "answer": "示例合成数据：共 128 条测试记录，来自三处模拟来源[[cite:a1]]。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1",
+          "lineStart": 1,
+          "lineEnd": 1
+        }
+      ],
+      "pageLines": {
+        "d1:2": [
+          "摘要",
+          "示例合成数据：共 128 条测试记录，来自三处模拟来源"
+        ]
+      },
+      "expect": {
+        "violations": [
+          "line_mismatch"
+        ],
+        "lineHitRate": 0
+      }
+    },
+    {
+      "name": "规则支持度：断言数字与引文不符",
+      "answer": "示例合成数据：共 200 条测试记录[[cite:a1]]。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1"
+        }
+      ],
+      "semanticSupport": "rules",
+      "expect": {
+        "violations": [
+          "unsupported_claim"
+        ],
+        "semanticSupportRate": 0
+      }
+    },
+    {
+      "name": "规则支持度：引文包含断言内容",
+      "answer": "示例合成数据：共 128 条测试记录[[cite:a1]]。",
+      "citations": [
+        {
+          "documentId": "d1",
+          "page": 2,
+          "quote": "示例合成数据：共 128 条测试记录，来自三处模拟来源",
+          "anchorId": "a1"
+        }
+      ],
+      "semanticSupport": "rules",
+      "expect": {
+        "violations": [],
+        "semanticSupportRate": 1
+      }
+    },
+    {
+      "name": "弱页码引用：句末标注且该页在读取账本中",
+      "answer": "示例合成记录来自三处模拟来源（第 2 页）。",
+      "citations": [],
+      "weakPageRefs": "on",
+      "readPages": [
+        {
+          "documentId": "d1",
+          "page": 2
+        }
+      ],
+      "expect": {
+        "violations": [],
+        "weakCitedSentences": 1,
+        "weakPageCitations": 1,
+        "weakCitationCoverage": 1
+      }
+    },
+    {
+      "name": "弱页码引用：标注页码不在读取账本中时只警示 page_not_read",
+      "answer": "示例合成记录来自三处模拟来源（第 2 页）。",
+      "citations": [],
+      "weakPageRefs": "on",
+      "readPages": [
+        {
+          "documentId": "d1",
+          "page": 1
+        }
+      ],
+      "expect": {
+        "violations": [
+          "page_not_read"
+        ],
+        "weakCitedSentences": 1,
+        "weakPageCitations": 1
+      }
+    }
+  ]
+}

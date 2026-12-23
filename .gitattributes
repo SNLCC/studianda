@@ -1,0 +1,32 @@
+* text=auto eol=lf
+
+# 二进制文件：不做行尾转换（许可证/资源证据按字节记录哈希）
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.7z binary
+*.crate binary
+*.wasm binary
+*.pfb binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.exe binary
+*.dll binary
+*.node binary
+*.pak binary
+*.dat binary
+*.bmp binary
+*.lib binary
+*.jar binary
+
+# tslib 官方发布 LICENSE 原文为 CRLF；证据哈希按字节记录，检查时需保持 CRLF
+legal/licenses/tslib@1.14.1-LICENSE.txt text eol=crlf
+legal/upstream/official/repos/Microsoft_tslib-LICENSE.txt text eol=crlf
+
+# Microsoft Windows SDK 许可 RTF 原文为 CRLF；哈希按原始字节记录，必须保留
+legal/upstream/official/windows-sdk/sdk_license.rtf binary
+legal/upstream/official/windows-sdk/redist.html binary

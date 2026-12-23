@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-12-21T16:33:21.186Z",
+  "pdfiumRepository": "chromium/pdfium",
+  "pdfiumMainCommit": "a84323421e94f484faca52dd9d027934eba42ab8",
+  "license": {
+    "pdfiumLicenseSha256": "1fe9dea718fbd75cf149adaf4d8a22a4335604d964ddb76d1b45383dec8668c9",
+    "licenseFoxitSha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7",
+    "byteEqual": false
+  },
+  "fonts": [
+    {
+      "font": "FoxitDingbats",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitDingbats.cpp",
+      "pdfiumBytes": 29513,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitDingbats.pfb",
+      "sha256": "845c752392b6c914fb989c75a08b7792b88f542d2499042ef2889f8c814a16ed",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitFixed",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitFixed.cpp",
+      "pdfiumBytes": 17597,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitFixed.pfb",
+      "sha256": "b6c8fe53f134b8b6d4578cd2d544df4cee9624c4efa8d51a560fb40ea296101b",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitFixedBold",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitFixedBold.cpp",
+      "pdfiumBytes": 18055,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitFixedBold.pfb",
+      "sha256": "f1b7159702973f54fc86254ea38bcf3712b2a736eb3a0995751e9f4bb45ad603",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitFixedBoldItalic",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitFixedBoldItalic.cpp",
+      "pdfiumBytes": 19151,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitFixedBoldItalic.pfb",
+      "sha256": "8a000945843bd31add06aee63bf9fd41b7578b4f3242a4b7cd46349ad9d24d4d",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitFixedItalic",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitFixedItalic.cpp",
+      "pdfiumBytes": 18746,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitFixedItalic.pfb",
+      "sha256": "5007faf8320fa1fcc08b8894b356ad976f60b992ba29ee5272578bbdebaf3876",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitSerif",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitSerif.cpp",
+      "pdfiumBytes": 19469,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitSerif.pfb",
+      "sha256": "4f57d2b9d884af8f907bf22df6019b52d86cbf6214fdbd02b1ae05472a543f35",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitSerifBold",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitSerifBold.cpp",
+      "pdfiumBytes": 19395,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitSerifBold.pfb",
+      "sha256": "0bdf4b04e964139818d51eda03d566ba999fc3ba2421b1c6c51f9dc969022e80",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitSerifBoldItalic",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitSerifBoldItalic.cpp",
+      "pdfiumBytes": 20733,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitSerifBoldItalic.pfb",
+      "sha256": "a406cac82583bf98175cb62c87ed5e95c45fbb34eece63a10b0a13e793cb2e10",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitSerifItalic",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitSerifItalic.cpp",
+      "pdfiumBytes": 21227,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitSerifItalic.pfb",
+      "sha256": "610ae0687198045c4db5d1a6650fd5e92536631706382eb8b72e38df578d0ae9",
+      "byteEqual": true
+    },
+    {
+      "font": "FoxitSymbol",
+      "pdfiumUrl": "https://github.com/chromium/pdfium/blob/main/core/fxge/fontdata/chromefontdata/FoxitSymbol.cpp",
+      "pdfiumBytes": 16729,
+      "pdfjsFile": "apps/desktop/src/renderer/public/standard_fonts/FoxitSymbol.pfb",
+      "sha256": "47967d055530e7357088a08403115425643ec2cdfd6201ba8af0fbd7116c1539",
+      "byteEqual": true
+    }
+  ]
+}

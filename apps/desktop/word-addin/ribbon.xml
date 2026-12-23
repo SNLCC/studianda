@@ -1,0 +1,34 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+  <ribbon>
+    <tabs>
+      <tab id="StudiandaTab" label="勘读" insertBeforeMso="TabAddIns">
+        <group id="StudiandaCiteGroup" label="引用">
+          <button id="SDInsertCitation" label="插入引用" size="large" image="sdIconInsert" screentip="在勘读窗口里选择文献并插入引文" onAction="SD_InsertCitation"/>
+          <button id="SDInsertAuthorNote" label="作者注" size="large" image="sdIconAuthorNote" screentip="插入作者简介、通讯作者、基金、收稿日期等首页地脚" supertip="作者注与正文引文、内容脚注分开：可选首页地脚无序号，或用 * / † 标记，都不会改动正文脚注的连续编号。请先把光标放在首页标题/作者行末尾。" onAction="SD_InsertAuthorNote"/>
+          <menu id="SDUpdateMenu" label="更新引用" size="large" image="sdIconUpdate" screentip="更新引文序号；可选择是否同时重建参考文献表，或打开文档设置" supertip="重建参考文献表会整段覆盖该段：手动改过的条目会丢失，要手动修改请先用「转为纯文本」。">
+            <button id="SDRefreshOnly" label="仅更新引文序号" onAction="SD_RefreshOnly"/>
+            <button id="SDRefreshFull" label="更新引文并重建参考文献表" onAction="SD_RefreshFull" supertip="按当前样式重建整个参考文献表段，手动编辑的条目会被覆盖。"/>
+            <button id="SDInsertBibliography" label="参考文献表插入到光标…" onAction="SD_InsertBibliographyAtCursor" supertip="把参考文献表（含标题段）移动或插入到光标位置；标题按样式语言生成（中文「参考文献」/英文 References、注释体 Bibliography）。"/>
+          <button id="SDAuditCitations" label="文档引用审计…" onAction="SD_AuditCitations" supertip="列出全文引文、标出已不在库中的文献；点某一行会在 Word 里选中那条引文，方便删改或重新插入。"/>
+          <button id="SDSetCitationLocator" label="补引文页码…" onAction="SD_SetCitationLocator" supertip="把光标放在一条已插入的引文里运行：为这条引文补/改引用页码（单条引文多篇文献时先选第几篇），只改标记并刷新引文，不重新插入。"/>
+          <button id="SDUpdateSettings" label="文档设置（样式 / 语言 / 序号样式）…" onAction="SD_UpdateCitations"/>
+          </menu>
+          <button id="SDUnlink" label="转为纯文本" size="large" image="sdIconUnlink" screentip="清除勘读引用标记（书签/变量），文字保留" supertip="把本插件插入的引文与参考文献转成普通文字，方便定稿投稿。不可撤销，建议先备份。" onAction="SD_UnlinkCitations"/>
+          <button id="SDTest" label="测试连接" size="large" image="sdIconTest" screentip="检查勘读主程序是否已启动、连接是否正常" onAction="SD_Test"/>
+        </group>
+        <group id="StudiandaStyleGroup" label="引用样式">
+          <button id="SDCitationStyles" label="引用样式库…" size="large" image="sdIconCiteStyles" screentip="管理内置/导入/自定义引用样式，并实时预览 3 条示例文献" supertip="内置与导入样式只读；「复制为自定义」后可改引文序号样式、作者、标题、参考文献表与中英术语。复制时保留原样式作者与许可。" onAction="SD_CitationStyles"/>
+          <button id="SDJournalAbbr" label="期刊缩写…" size="large" image="sdIconJournalAbbr" screentip="设置本文件是否使用期刊缩写，并维护「期刊全名 = 缩写」对照表" supertip="关闭时显示期刊全名。对照表是全局的（勘读 设置 → 期刊缩写 里也能改）；这里改完会立即刷新当前文档的引文。" onAction="SD_JournalAbbreviations"/>
+        </group>
+        <group id="SDTypesetGroup" label="排版">
+          <menu id="SDTypesetMenu" label="排版" size="large" image="sdIconBibliography" screentip="导入一次学校模板，之后勾选字段套用；支持复制节与保真合并">
+            <button id="SDTypesetLibrary" label="排版库…" onAction="SD_TypesetLibrary" supertip="从已导入的格式模板库选模板：可导入 .dotx/.dotm 模板，也能导入 .docx 样例论文提取格式。按模板实际包含的字段勾选，选择分节映射与封面处理，再套用。模板导入一次后长期复用。"/>
+            <button id="SDTypesetRevert" label="撤销上次排版" onAction="SD_TypesetRevert" supertip="把上一次套用模板库的页面设置/页眉页脚/页码/样式还原到套用前的快照；模板文件本身不会被修改。"/>
+            <button id="SDTypesetSettings" label="排版设置…" onAction="SD_TypesetSettings" supertip="在勘读窗口调整页边距、正文/标题字号与行距、参考文献字号，再一次性应用到当前文档；只改样式与页面设置，不动正文文字。"/>
+            <button id="SDQueueActions" label="接收排队任务" onAction="SD_ProcessQueuedActions" supertip="AI/外部助手排队的排版任务：这里手动接收（切到 Word 窗口时也会自动检查）。执行前会显示确认对话框，套用后可「撤销上次排版」。"/>
+          </menu>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

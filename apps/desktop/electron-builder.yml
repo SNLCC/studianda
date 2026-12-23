@@ -1,0 +1,112 @@
+appId: com.studianda.app
+productName: Studianda
+# 直接用 pnpm 已安装的 Electron 发行目录，不在打包阶段再联网下载/校验 zip：
+# CI 的 pnpm install 已经把 Electron 解压到 node_modules/electron/dist，离线与弱网环境更稳。
+electronDist: node_modules/electron/dist
+# 安装包文件名固定为 Studianda-Setup-<version>.exe：electron-updater 的 latest.yml 里
+# path / files[0].url 都指向它，改名会导致旧版本找不到更新包；scripts/package.mjs 按此名校验。
+artifactName: Studianda-Setup-${version}.${ext}
+# 生成 electron-updater 2.16+ 格式的 latest.yml（不再写 electron-updater 1.x 的 sha2 字段）。
+electronUpdaterCompatibility: '>= 2.16'
+# 自动更新渠道：应用内更新从 GitHub Releases 读取 latest.yml 与安装包。
+# owner / repo 必须显式写出：应用内更新只依赖安装包里的 resources/app-update.yml
+# （由 scripts/package.mjs 按这段配置生成），不依赖仓库的 git remote。
+# releaseType: draft 只影响 electron-builder 自己发布时建 draft；本仓库的 Release 由
+# .github/workflows/release.yml 用 gh release create 创建，打包脚本始终带 --publish never。
+publish:
+  provider: github
+  owner: SNLCC
+  repo: studianda
+  releaseType: draft
+directories:
+  output: release
+files:
+  - out/**/*
+  - package.json
+  - LICENSE
+  - NOTICE
+  - "!**/*.map"
+  - "!**/*.test.*"
+  - "!**/.preview-*/**"
+  - "!**/.preview*/**"
+  - "!**/out/core/src/**"
+  # 渲染层使用 out/renderer/assets 中 Vite 产出的哈希字体副本；@studianda/ui 的源字体已被打进去一次，
+  # 不能再随 node_modules 复制第二份（9 个 woff2 约 40 MB，重复占 asar 体积）。
+  - "!**/node_modules/@studianda/ui/src/styles/assets/fonts/**"
+  - "!**/test/**"
+  - "!**/tests/**"
+  - "!**/docs/**"
+  - "!**/benchmark/**"
+  - "!**/benchmarks/**"
+  - "!**/pdfjs-dist/standard_fonts/Liberation*"
+  - "!**/pdfjs-dist/standard_fonts/LICENSE_LIBERATION"
+  - "!**/pdfjs-dist/wasm/quickjs*"
+  # @napi-rs/canvas 的其它平台可选依赖不应进入 Windows x64 安装包
+  # （每个 24–38 MB；根 package.json 的 pnpm.supportedArchitectures 也会阻止安装）
+  - "!**/@napi-rs/canvas-android-*/**"
+  - "!**/@napi-rs/canvas-darwin-*/**"
+  - "!**/@napi-rs/canvas-linux-*/**"
+  - "!**/@napi-rs/canvas-win32-arm64-*/**"
+  # E2E 用例、截图基线与样本 PDF 只在本地手动运行，不进安装包。用例本身放在内部资料
+  # 目录（不在 files 白名单里），这里再显式排除一次：以后即使把测试夹具或
+  # 辅助页面放进 out/**，也不会被顺手打进安装包。
+  - "!**/e2e/**"
+  - "!**/*.e2e.*"
+  - "!**/baselines/**"
+extraResources:
+  # MCP stdio bridge：DSH/其他 agent 通过它调用 Core 的只读 Agent 路由。
+  - from: ../../packages/agent-bridge/dist/agent-bridge.mjs
+    to: agent-bridge.mjs
+  - from: ../../packages/agent-bridge/dist/agent-bridge.mjs.sha256
+    to: agent-bridge.mjs.sha256
+  - from: ../../legal
+    to: legal
+  # 完整版《使用须知与隐私说明》随安装包分发；安装包与源码仓库各自保留完整文件。
+  - from: ../../docs/USAGE-NOTICE.md
+    to: legal/USAGE-NOTICE.md
+  - from: ../../LICENSE
+    to: LICENSE
+  - from: ../../NOTICE
+    to: NOTICE
+  # 运行期窗口 / 任务栏图标（开卷版）；ico 给 Windows 用，png 作为其它平台/兜底。
+  - from: build/icon-open.ico
+    to: icon-open.ico
+  - from: build/icon-open.png
+    to: icon-open.png
+  # Word 加载项模板：安装器复制到 Word STARTUP，卸载时删除（见 build/nsis/aumid.nsh）；
+  # 应用每次启动还会按内容比对同步一次，兜住「安装时 Word 正在运行」的情况
+  # （见 src/main/word-addin.ts）。模板源码在 word-addin/，不要手改 bin 产物。
+  - from: word-addin/Studianda.dotm
+    to: word-addin/Studianda.dotm
+asar: true
+asarUnpack:
+  - "**/*.node"
+  - "**/@napi-rs/canvas/**"
+  - "**/tesseract.js/**"
+  - "**/tesseract.js-core/**"
+win:
+  executableName: Studianda
+  # 安装包、卸载程序、安装后的 exe / 桌面快捷方式 / 开始菜单统一用「叠书版」；
+  # 打开之后窗口与任务栏图标由 BrowserWindow.icon 换成「开卷版」（见 src/main/index.ts）。
+  icon: build/icon.ico
+  target:
+    - nsis
+nsis:
+  license: build/INSTALLER-NOTICE.txt
+  # WinShell 上游无许可文本，不能随包再分发。当前固定的 app-builder-lib 26.18.0 模板
+  # 已不再调用该插件；scripts/patch-nsis-templates.mjs 作为幂等防回归，若模板再出现调用
+  # 就改写为 build/nsis/aumid.nsh 的宏。见 build/nsis/aumid.nsh。
+  include: nsis/aumid.nsh
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 勘读Studianda
+mac:
+  target:
+    - dmg
+  category: public.app-category.productivity

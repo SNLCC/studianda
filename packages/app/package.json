@@ -1,0 +1,41 @@
+{
+  "name": "@studianda/app",
+  "version": "0.1.64",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "node ../../scripts/build-lib.mjs .",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@studianda/agent-runtime": "workspace:*",
+    "@studianda/api-client": "workspace:*",
+    "@studianda/host": "workspace:*",
+    "@studianda/shared": "workspace:*",
+    "@studianda/ui": "workspace:*",
+    "@tanstack/react-query": "^5.90.0",
+    "pdfjs-dist": "^6.4.299",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "19.2.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0"
+  }
+}

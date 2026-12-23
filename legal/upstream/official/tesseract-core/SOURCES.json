@@ -1,0 +1,79 @@
+{
+  "fetchedAt": "2026-10-28T06:32:44.648Z",
+  "items": [
+    {
+      "file": "DanBloomberg-leptonica.txt",
+      "url": "https://raw.githubusercontent.com/DanBloomberg/leptonica/master/COPYING",
+      "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806",
+      "size": 1521
+    },
+    {
+      "file": "giflib-COPYING.txt",
+      "url": "https://raw.githubusercontent.com/mirrorer/giflib/fa37672085ce4b3d62c51627ab3c8cf2dda8009a/COPYING",
+      "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e",
+      "size": 1088,
+      "component": "mirrorer/giflib@fa37672085ce4b3d62c51627ab3c8cf2dda8009a, gitlink pin of tesseract.js-core@v7.0.0 third_party/giflib",
+      "submodulePin": "fa37672085ce4b3d62c51627ab3c8cf2dda8009a",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "file": "libjpeg-README-IJG.txt",
+      "url": "https://raw.githubusercontent.com/LuaDist/libjpeg/6c0fcb8ddee365e7abc4d332662b06900612e923/README",
+      "sha256": "c791da525733040e622ed257c7b096b8f5191b332604ead0c6bc2b54cbd8e0d1",
+      "size": 19110,
+      "component": "LuaDist/libjpeg@6c0fcb8ddee365e7abc4d332662b06900612e923 (Independent JPEG Group's libjpeg release 9a, 19-Jan-2014), gitlink pin of tesseract.js-core@v7.0.0 third_party/libjpeg; NOT libjpeg-turbo",
+      "submodulePin": "6c0fcb8ddee365e7abc4d332662b06900612e923",
+      "snapshotUrl": "https://codeload.github.com/LuaDist/libjpeg/tar.gz/6c0fcb8ddee365e7abc4d332662b06900612e923",
+      "snapshotSha256": "daf72156ce51b85b42e3387c46b7f79e7391f84452ad6e62b5524026c25119e4",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "file": "libjpeg-jversion.h",
+      "url": "https://raw.githubusercontent.com/LuaDist/libjpeg/6c0fcb8ddee365e7abc4d332662b06900612e923/jversion.h",
+      "sha256": "b633de5810267f61e51879d1ee13ea5c39d405fcf49b0e2a749ec8a7fe6b9e25",
+      "size": 396,
+      "component": "Version header of LuaDist/libjpeg@6c0fcb8ddee365e7abc4d332662b06900612e923: JVERSION \"9a  19-Jan-2014\""
+    },
+    {
+      "file": "libpng-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/pnggroup/libpng/libpng16/LICENSE",
+      "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526",
+      "size": 5345
+    },
+    {
+      "file": "libtiff-LICENSE.md",
+      "url": "https://raw.githubusercontent.com/libsdl-org/libtiff/master/LICENSE.md",
+      "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade",
+      "size": 2416
+    },
+    {
+      "file": "libwebp-COPYING.txt",
+      "url": "https://raw.githubusercontent.com/webmproject/libwebp/main/COPYING",
+      "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+      "size": 1496
+    },
+    {
+      "file": "openlibm-LICENSE.md",
+      "url": "https://raw.githubusercontent.com/JuliaMath/openlibm/master/LICENSE.md",
+      "sha256": "b1843fbf5b03f519a5f0a44fce751bdd1022ae7148614923f9d6293e17a18b17",
+      "size": 5857
+    },
+    {
+      "file": "tesseract-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/main/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    {
+      "file": "zlib-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/madler/zlib/master/LICENSE",
+      "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+      "size": 1002
+    }
+  ],
+  "limitations": [
+    "Most URLs were captured from upstream master/main branches as license reference texts, not from commit-pinned URLs; the sha256 values anchor the captured bytes. The libjpeg-README-IJG.txt row was pinned on 2026-12-19 and the giflib-COPYING.txt row was corrected on 2026-12-21 to the license text from its actual tesseract.js-core@v7.0.0 gitlink commit; the latter now includes the GIFLIB copyright notice.",
+    "These are license/copyright texts only; they are not sources of the compiled WASM. tesseract.js-core README describes the upstream modifications to Tesseract.",
+    "Tesseract upstream has no NOTICE file, so Apache-2.0 section 4(d) is not triggered; the Apache-2.0 license text is shipped."
+  ]
+}

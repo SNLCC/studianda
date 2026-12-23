@@ -1,0 +1,83 @@
+[
+  {
+    "file": "StudiandaSerifSC-Regular.woff2",
+    "bytes": 11325984,
+    "sha256": "8A63CEA420FBA821EFFFE61F993E474C809834022858216E58596CC863AD2D72",
+    "weight": 400,
+    "tier": "full",
+    "codepoints": 44777,
+    "renamed": true
+  },
+  {
+    "file": "StudiandaSerifSC-SemiBold.woff2",
+    "bytes": 11426828,
+    "sha256": "05C831B5D4533BE29A3E37292F93C2801347411B6A0C879AB53063CB8EA3D995",
+    "weight": 600,
+    "tier": "full",
+    "codepoints": 44777,
+    "renamed": true
+  },
+  {
+    "file": "StudiandaSansSC-Regular.woff2",
+    "bytes": 7667516,
+    "sha256": "26F28C9EE80902259972C9CC2A5A6F7BB52CE36BFC0D848F8DC4413D4027693F",
+    "weight": 400,
+    "tier": "full",
+    "codepoints": 44810,
+    "renamed": true
+  },
+  {
+    "file": "StudiandaSansSC-Medium.woff2",
+    "bytes": 7795264,
+    "sha256": "398E02503B2D7B562F98614EBA60259FDA6520F5D1666FADB9AA7EECA3AE50EF",
+    "weight": 500,
+    "tier": "full",
+    "codepoints": 44810,
+    "renamed": true
+  },
+  {
+    "file": "StudiandaKaiSC-Regular.woff2",
+    "bytes": 1683820,
+    "sha256": "D0ED8FC6C6C80DE00BD644BF2D007269DA2534D98250EBF94C179DFA28F6AFD7",
+    "weight": null,
+    "tier": "gb2312",
+    "codepoints": 8648,
+    "renamed": true
+  },
+  {
+    "file": "StudiandaSerifLatin-Regular.woff2",
+    "bytes": 153376,
+    "sha256": "D681F0ED07E499BBB96AEB6A0C002A7A6B3FE5591B1F18BCE37201893196D54E",
+    "weight": 400,
+    "tier": "latin",
+    "codepoints": 2965,
+    "renamed": true
+  },
+  {
+    "file": "StudiandaSerifLatin-SemiBold.woff2",
+    "bytes": 168396,
+    "sha256": "061907E1498D7CD681D8BB40E157A71D75E1D489DE54E101266567877FA76158",
+    "weight": 600,
+    "tier": "latin",
+    "codepoints": 2965,
+    "renamed": true
+  },
+  {
+    "file": "StudiandaSansLatin-Regular.woff2",
+    "bytes": 186600,
+    "sha256": "6C1D50D8AA2BEC3E04B1A87DFABB7006150809D28B165DEC88CE2E502A5A5265",
+    "weight": 400,
+    "tier": "latin",
+    "codepoints": 3094,
+    "renamed": true
+  },
+  {
+    "file": "StudiandaSansLatin-Medium.woff2",
+    "bytes": 197980,
+    "sha256": "0830BA9D4F82ABF063630334D904D96030ED1316F9ED2231C0C3856BF3505C48",
+    "weight": 500,
+    "tier": "latin",
+    "codepoints": 3094,
+    "renamed": true
+  }
+]

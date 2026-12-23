@@ -1,0 +1,2591 @@
+{
+  "generatedAt": "2026-12-23T06:34:37.142Z",
+  "electron": "44.5.1",
+  "node": "24.21.0",
+  "asar": "app.asar",
+  "installer": {
+    "version": "0.1.64",
+    "path": "apps/desktop/release/Studianda-Setup-0.1.64.exe",
+    "bytes": 211810142,
+    "sha256": "01a3c67025a6df6d9bd080f728cb408ed2446ac723c506cbcdcfef94de5b2ea9",
+    "components": [
+      "NSIS 安装器 stub",
+      "nsis7z.dll",
+      "StdUtils.dll",
+      "UAC.dll",
+      "elevate.exe"
+    ]
+  },
+  "runtime": [
+    {
+      "name": "Electron",
+      "version": "44.5.1",
+      "license": "MIT",
+      "repository": "https://github.com/electron/electron",
+      "licenseFiles": [
+        {
+          "path": "electron/LICENSE.txt",
+          "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
+        }
+      ]
+    },
+    {
+      "name": "Chromium",
+      "version": "bundled with Electron 44.5.1",
+      "license": "BSD-3-Clause and third-party notices",
+      "repository": "https://www.chromium.org/",
+      "licenseFiles": [
+        {
+          "path": "electron/LICENSES.chromium.html",
+          "sha256": "7b328b8c7463ac9bfc7dc648c751533517c8441a0b5b21047d6c0b2620e60d70"
+        }
+      ]
+    },
+    {
+      "name": "Node.js",
+      "version": "24.21.0",
+      "license": "MIT",
+      "repository": "https://github.com/nodejs/node",
+      "licenseFiles": [
+        {
+          "path": "runtime/Node-LICENSE.txt",
+          "sha256": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace"
+        }
+      ]
+    },
+    {
+      "name": "Electron 运行时二进制（第三方 DLL / ICU / Pak / V8 快照）",
+      "version": "44.5.1",
+      "license": "BSD-3-Clause 等（逐组件声明见 Chromium 第三方声明）",
+      "ecosystem": "bundled",
+      "kind": "electron-runtime-binary",
+      "source": {
+        "url": "https://github.com/electron/electron/releases/tag/v44.5.1",
+        "sha256": "9b382492dcfee91f8f9e92c91f7972550a1b95d2299cac72279dab33a600d7db",
+        "verified": true,
+        "reason": "官方发行物 electron-v44.5.1-win32-x64.zip 的 SHA-256 已记录（9b382492…d7db），并与 GitHub Release API 提供的资产 digest 核对一致；下列 DLL/ICU/Pak/V8 快照均逐字节来自该 zip（69/69 文件、55/55 locale 与官方 zip 一致）。因 Electron 不单独发布单个 DLL 的哈希，本条目以发行物整体 zip 的 SHA-256 作为来源锚点。"
+      },
+      "licenseFiles": [
+        {
+          "path": "electron/LICENSES.chromium.html",
+          "sha256": "7b328b8c7463ac9bfc7dc648c751533517c8441a0b5b21047d6c0b2620e60d70"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "apps/desktop/node_modules/electron/dist/d3dcompiler_47.dll",
+          "bytes": 4741488,
+          "sha256": "a05f99734f7c4822fefc12b367af21fd0976ed6608752fb1e1e80b6ece7ecbbb"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/dxcompiler.dll",
+          "bytes": 25745408,
+          "sha256": "0c7a5fab6466c211fe39d90d845b7d6a64ac73e8c809d4fa0c09907bb45c1f3d"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/dxil.dll",
+          "bytes": 1509760,
+          "sha256": "77e039c905030a641e53658a008b74e90635a5ea9b6b79eabd0f2003bdfca59a"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/vulkan-1.dll",
+          "bytes": 939520,
+          "sha256": "5549afe706236d5c7ad5df4607c51639c790dfd118770eb27af8f2c5c076c3c7"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/vk_swiftshader.dll",
+          "bytes": 5520384,
+          "sha256": "3d8555de997bca1e58a72c6a8bc13a8267dca2c882ee0a783803470b289d1d23"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/vk_swiftshader_icd.json",
+          "bytes": 106,
+          "sha256": "32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/icudtl.dat",
+          "bytes": 10876560,
+          "sha256": "9f48c7f9c7c94d516a14870707e910ab94d75ae640ff6842c4af53276cd26ebe"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/chrome_100_percent.pak",
+          "bytes": 719654,
+          "sha256": "ab7c4b7b6cb8832a31d44b95ec50ce52294f49422a3bdde4e21968eca2930cbe"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/chrome_200_percent.pak",
+          "bytes": 1269017,
+          "sha256": "30fa4a6e27c9ff2fb0f939f01158477e621a67d86e9ecb84cf11b3947db8eb9d"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/resources.pak",
+          "bytes": 12435875,
+          "sha256": "ee5707e9409e76742e1dacdae0ebbb3c567b8772ce5bbcb9785aa215f5784c22"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/snapshot_blob.bin",
+          "bytes": 368768,
+          "sha256": "0b18f38d50c8f96c9fa2b8205c66c25b3ae45c985e8f2e7b6ecfab9f4d4d19d0"
+        },
+        {
+          "path": "apps/desktop/node_modules/electron/dist/v8_context_snapshot.bin",
+          "bytes": 742200,
+          "sha256": "6d747f11d721655b780a47f6010eeef8428266e7521280e1e094d27c6f34311d"
+        }
+      ]
+    },
+    {
+      "name": "FFmpeg（Electron 内置 ffmpeg.dll）",
+      "version": "Electron 44.5.1 内置构建",
+      "license": "LGPL-2.1-or-later",
+      "ecosystem": "bundled",
+      "kind": "ffmpeg-binary",
+      "source": {
+        "url": "https://github.com/electron/electron/releases/tag/v44.5.1",
+        "sha256": "9b382492dcfee91f8f9e92c91f7972550a1b95d2299cac72279dab33a600d7db",
+        "verified": true,
+        "reason": "ffmpeg.dll 与 Electron 44.5.1 官方发行物 electron-v44.5.1-win32-x64.zip（SHA-256 9b382492…d7db，与 GitHub Release API digest 一致）内同名文件逐字节相同；Electron 不为单个 DLL 发布官方哈希，故以发行物 zip 锚定来源。LGPL 原文与 §6(c) 书面源码要约随包提供（upstream/official/ffmpeg-*）；要约中已写明对应源码的官方版本/构建参数与获取方式。"
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/ffmpeg-LGPL-2.1.txt",
+          "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+        },
+        {
+          "path": "upstream/official/ffmpeg-SOURCE-OFFER.md",
+          "sha256": "14867b73945135c0692f9f2036d2da894774271b7b68379f355bf78d0636d3ac"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "apps/desktop/node_modules/electron/dist/ffmpeg.dll",
+          "bytes": 3113472,
+          "sha256": "7728490eb079c19b17baeff2b6590c976f6a928b3c17923aeb4fcf1f1f31d299"
+        }
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "font": true,
+      "name": "Noto Serif CJK SC",
+      "version": "2.003",
+      "license": "SIL Open Font License 1.1",
+      "repository": "https://github.com/notofonts/noto-cjk/releases",
+      "homepage": "https://github.com/notofonts/noto-cjk/releases",
+      "packageJson": "",
+      "fontAlias": "Studianda Serif",
+      "fontUpstreamName": "",
+      "fontWeights": [
+        400,
+        600
+      ],
+      "fontRenamed": true,
+      "fontReservedName": null,
+      "fontCopyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+      "licenseFiles": [
+        {
+          "path": "licenses/font-noto-serif-cjk-sc-NotoSerifCJK-OFL-1.1.txt",
+          "entry": "legal/font-licenses/NotoSerifCJK-OFL-1.1.txt",
+          "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+        }
+      ],
+      "ecosystem": "bundled",
+      "kind": "font-file",
+      "artifacts": [
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaSerifSC-Regular.woff2",
+          "bytes": 11325984,
+          "sha256": "8a63cea420fba821efffe61f993e474c809834022858216e58596cc863ad2d72"
+        },
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaSerifSC-SemiBold.woff2",
+          "bytes": 11426828,
+          "sha256": "05c831b5d4533be29a3e37292f93c2801347411b6a0c879ab53063cb8ea3d995"
+        }
+      ],
+      "source": {
+        "url": "https://github.com/notofonts/noto-cjk/releases",
+        "sha256": "DBF8AC0523DC19FA6294C52CE127A81C1B5B43DDC2E0915942BFD50AA58F4C53",
+        "verified": true,
+        "reason": "source.sha256 为构建输入（上游变量字体）的哈希，记录于 legal/fonts.json；随包 woff2 的 bytes 与 sha256 由生成器现算，并与 packages/ui/src/styles/assets/fonts/fonts.manifest.json 逐文件核对一致。"
+      }
+    },
+    {
+      "font": true,
+      "name": "Noto Sans CJK SC",
+      "version": "2.004",
+      "license": "SIL Open Font License 1.1",
+      "repository": "https://github.com/notofonts/noto-cjk/releases",
+      "homepage": "https://github.com/notofonts/noto-cjk/releases",
+      "packageJson": "",
+      "fontAlias": "Studianda Sans",
+      "fontUpstreamName": "",
+      "fontWeights": [
+        400,
+        500
+      ],
+      "fontRenamed": true,
+      "fontReservedName": "Source",
+      "fontCopyright": "© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+      "licenseFiles": [
+        {
+          "path": "licenses/font-noto-sans-cjk-sc-NotoSansCJK-OFL-1.1.txt",
+          "entry": "legal/font-licenses/NotoSansCJK-OFL-1.1.txt",
+          "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+        }
+      ],
+      "ecosystem": "bundled",
+      "kind": "font-file",
+      "artifacts": [
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaSansSC-Regular.woff2",
+          "bytes": 7667516,
+          "sha256": "26f28c9ee80902259972c9cc2a5a6f7bb52ce36bfc0d848f8dc4413d4027693f"
+        },
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaSansSC-Medium.woff2",
+          "bytes": 7795264,
+          "sha256": "398e02503b2d7b562f98614eba60259fda6520f5d1666fadb9aa7eeca3ae50ef"
+        }
+      ],
+      "source": {
+        "url": "https://github.com/notofonts/noto-cjk/releases",
+        "sha256": "990C807E79C25662A5A9ECF7F971BAEB2BF2EAB9A559E5ECF15CDFDB8561D21F",
+        "verified": true,
+        "reason": "source.sha256 为构建输入（上游变量字体）的哈希，记录于 legal/fonts.json；随包 woff2 的 bytes 与 sha256 由生成器现算，并与 packages/ui/src/styles/assets/fonts/fonts.manifest.json 逐文件核对一致。"
+      }
+    },
+    {
+      "font": true,
+      "name": "LXGW WenKai GB（霞鹜文楷 GB）",
+      "version": "1.530",
+      "license": "SIL Open Font License 1.1",
+      "repository": "https://github.com/lxgw/LxgwWenKaiGB/releases",
+      "homepage": "https://github.com/lxgw/LxgwWenKaiGB/releases",
+      "packageJson": "",
+      "fontAlias": "Studianda Kai",
+      "fontUpstreamName": "LXGW WenKai GB（霞鹜文楷 GB）",
+      "fontWeights": [
+        400
+      ],
+      "fontRenamed": true,
+      "fontReservedName": "霞鹜 / 霞鶩 / 落霞孤鹜 / 落霞孤鶩 / LXGW",
+      "fontCopyright": "Copyright 2022-2026 LXGW (https://github.com/lxgw/LxgwWenKaiGB), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'.\nCopyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)",
+      "licenseFiles": [
+        {
+          "path": "licenses/font-lxgw-wenkai-gb-LXGWWenKaiGB-OFL-1.1.txt",
+          "entry": "legal/font-licenses/LXGWWenKaiGB-OFL-1.1.txt",
+          "sha256": "a8aa32c38a3402ba4e40fb6d39c913300dd4a0336290dce5c14e3a2f9308d092"
+        }
+      ],
+      "ecosystem": "bundled",
+      "kind": "font-file",
+      "artifacts": [
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaKaiSC-Regular.woff2",
+          "bytes": 1683820,
+          "sha256": "d0ed8fc6c6c80de00bd644bf2d007269da2534d98250ebf94c179dfa28f6afd7"
+        }
+      ],
+      "source": {
+        "url": "https://github.com/lxgw/LxgwWenKaiGB/releases",
+        "sha256": "5561D48097D92E5AB99FE7B1459D381BBCDFF533BFC479207B089C6860C3990E",
+        "verified": true,
+        "reason": "source.sha256 为构建输入（上游变量字体）的哈希，记录于 legal/fonts.json；随包 woff2 的 bytes 与 sha256 由生成器现算，并与 packages/ui/src/styles/assets/fonts/fonts.manifest.json 逐文件核对一致。"
+      }
+    },
+    {
+      "font": true,
+      "name": "Noto Serif",
+      "version": "2.015",
+      "license": "SIL Open Font License 1.1",
+      "repository": "https://github.com/notofonts/latin-greek-cyrillic",
+      "homepage": "https://github.com/notofonts/latin-greek-cyrillic",
+      "packageJson": "",
+      "fontAlias": "Studianda Serif Latin",
+      "fontUpstreamName": "",
+      "fontWeights": [
+        400,
+        600
+      ],
+      "fontRenamed": true,
+      "fontReservedName": null,
+      "fontCopyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "licenseFiles": [
+        {
+          "path": "licenses/font-noto-serif-latin-NotoLatin-OFL-1.1.txt",
+          "entry": "legal/font-licenses/NotoLatin-OFL-1.1.txt",
+          "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+        }
+      ],
+      "ecosystem": "bundled",
+      "kind": "font-file",
+      "artifacts": [
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaSerifLatin-Regular.woff2",
+          "bytes": 153376,
+          "sha256": "d681f0ed07e499bbb96aeb6a0c002a7a6b3fe5591b1f18bce37201893196d54e"
+        },
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaSerifLatin-SemiBold.woff2",
+          "bytes": 168396,
+          "sha256": "061907e1498d7cd681d8bb40e157a71d75e1d489de54e101266567877fa76158"
+        }
+      ],
+      "source": {
+        "url": "https://github.com/notofonts/latin-greek-cyrillic",
+        "sha256": "4D8E6761424656867019081A1A01336F3CB086982682698714054FC33F782713",
+        "verified": true,
+        "reason": "source.sha256 为构建输入（上游变量字体）的哈希，记录于 legal/fonts.json；随包 woff2 的 bytes 与 sha256 由生成器现算，并与 packages/ui/src/styles/assets/fonts/fonts.manifest.json 逐文件核对一致。"
+      }
+    },
+    {
+      "font": true,
+      "name": "Noto Sans",
+      "version": "2.015",
+      "license": "SIL Open Font License 1.1",
+      "repository": "https://github.com/notofonts/latin-greek-cyrillic",
+      "homepage": "https://github.com/notofonts/latin-greek-cyrillic",
+      "packageJson": "",
+      "fontAlias": "Studianda Sans Latin",
+      "fontUpstreamName": "",
+      "fontWeights": [
+        400,
+        500
+      ],
+      "fontRenamed": true,
+      "fontReservedName": null,
+      "fontCopyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "licenseFiles": [
+        {
+          "path": "licenses/font-noto-sans-latin-NotoLatin-OFL-1.1.txt",
+          "entry": "legal/font-licenses/NotoLatin-OFL-1.1.txt",
+          "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+        }
+      ],
+      "ecosystem": "bundled",
+      "kind": "font-file",
+      "artifacts": [
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaSansLatin-Regular.woff2",
+          "bytes": 186600,
+          "sha256": "6c1d50d8aa2bec3e04b1a87dfabb7006150809d28b165dec88ce2e502a5a5265"
+        },
+        {
+          "path": "packages/ui/src/styles/assets/fonts/StudiandaSansLatin-Medium.woff2",
+          "bytes": 197980,
+          "sha256": "0830ba9d4f82abf063630334d904d96030ed1316f9ed2231c0c3856bf3505c48"
+        }
+      ],
+      "source": {
+        "url": "https://github.com/notofonts/latin-greek-cyrillic",
+        "sha256": "BFB7BB691513F12E734DC346C03A03F784912432D7E3FA8E56EFCF906FE86B3D",
+        "verified": true,
+        "reason": "source.sha256 为构建输入（上游变量字体）的哈希，记录于 legal/fonts.json；随包 woff2 的 bytes 与 sha256 由生成器现算，并与 packages/ui/src/styles/assets/fonts/fonts.manifest.json 逐文件核对一致。"
+      }
+    }
+  ],
+  "asarFonts": {
+    "note": "app.asar 内字体副本的逐文件清单（不是重复许可声明）：9 个 woff2 位于 /out/renderer/assets/（文件名带 Vite hash，与 packages/ui 源 woff2 同哈希）；10 个 Foxit*.pfb 各出现在 3 个路径共 30 份，同名副本逐字节一致。由 scripts/audit-packaged-legal.mjs 从实际 app.asar 现算，check:legal 会复算。",
+    "container": "apps/desktop/release/win-unpacked/resources/app.asar",
+    "woff2": [
+      {
+        "path": "/out/renderer/assets/StudiandaKaiSC-Regular-AxzcY00J.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaKaiSC-Regular.woff2",
+        "fontName": "LXGW WenKai GB（霞鹜文楷 GB）",
+        "fontAlias": "Studianda Kai",
+        "bytes": 1683820,
+        "sha256": "d0ed8fc6c6c80de00bd644bf2d007269da2534d98250ebf94c179dfa28f6afd7"
+      },
+      {
+        "path": "/out/renderer/assets/StudiandaSansLatin-Medium-BQBc7NGa.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaSansLatin-Medium.woff2",
+        "fontName": "Noto Sans",
+        "fontAlias": "Studianda Sans Latin",
+        "bytes": 197980,
+        "sha256": "0830ba9d4f82abf063630334d904d96030ed1316f9ed2231c0c3856bf3505c48"
+      },
+      {
+        "path": "/out/renderer/assets/StudiandaSansLatin-Regular-CFQAuUl0.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaSansLatin-Regular.woff2",
+        "fontName": "Noto Sans",
+        "fontAlias": "Studianda Sans Latin",
+        "bytes": 186600,
+        "sha256": "6c1d50d8aa2bec3e04b1a87dfabb7006150809d28b165dec88ce2e502a5a5265"
+      },
+      {
+        "path": "/out/renderer/assets/StudiandaSansSC-Medium-KQ27zfUi.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaSansSC-Medium.woff2",
+        "fontName": "Noto Sans CJK SC",
+        "fontAlias": "Studianda Sans",
+        "bytes": 7795264,
+        "sha256": "398e02503b2d7b562f98614eba60259fda6520f5d1666fadb9aa7eeca3ae50ef"
+      },
+      {
+        "path": "/out/renderer/assets/StudiandaSansSC-Regular-C2yFEYDF.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaSansSC-Regular.woff2",
+        "fontName": "Noto Sans CJK SC",
+        "fontAlias": "Studianda Sans",
+        "bytes": 7667516,
+        "sha256": "26f28c9ee80902259972c9cc2a5a6f7bb52ce36bfc0d848f8dc4413d4027693f"
+      },
+      {
+        "path": "/out/renderer/assets/StudiandaSerifLatin-Regular-DkrgNW6B.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaSerifLatin-Regular.woff2",
+        "fontName": "Noto Serif",
+        "fontAlias": "Studianda Serif Latin",
+        "bytes": 153376,
+        "sha256": "d681f0ed07e499bbb96aeb6a0c002a7a6b3fe5591b1f18bce37201893196d54e"
+      },
+      {
+        "path": "/out/renderer/assets/StudiandaSerifLatin-SemiBold-CJt7Yk_-.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaSerifLatin-SemiBold.woff2",
+        "fontName": "Noto Serif",
+        "fontAlias": "Studianda Serif Latin",
+        "bytes": 168396,
+        "sha256": "061907e1498d7cd681d8bb40e157a71d75e1d489de54e101266567877fa76158"
+      },
+      {
+        "path": "/out/renderer/assets/StudiandaSerifSC-Regular-Gp_qeee1.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaSerifSC-Regular.woff2",
+        "fontName": "Noto Serif CJK SC",
+        "fontAlias": "Studianda Serif",
+        "bytes": 11325984,
+        "sha256": "8a63cea420fba821efffe61f993e474c809834022858216e58596cc863ad2d72"
+      },
+      {
+        "path": "/out/renderer/assets/StudiandaSerifSC-SemiBold-hb2onrm2.woff2",
+        "source": "packages/ui/src/styles/assets/fonts/StudiandaSerifSC-SemiBold.woff2",
+        "fontName": "Noto Serif CJK SC",
+        "fontAlias": "Studianda Serif",
+        "bytes": 11426828,
+        "sha256": "05c831b5d4533be29a3e37292f93c2801347411b6a0c879ab53063cb8ea3d995"
+      }
+    ],
+    "pfb": [
+      {
+        "name": "FoxitDingbats.pfb",
+        "bytes": 29513,
+        "sha256": "845c752392b6c914fb989c75a08b7792b88f542d2499042ef2889f8c814a16ed",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitDingbats.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitDingbats.pfb",
+          "/out/renderer/standard_fonts/FoxitDingbats.pfb"
+        ]
+      },
+      {
+        "name": "FoxitFixed.pfb",
+        "bytes": 17597,
+        "sha256": "b6c8fe53f134b8b6d4578cd2d544df4cee9624c4efa8d51a560fb40ea296101b",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitFixed.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitFixed.pfb",
+          "/out/renderer/standard_fonts/FoxitFixed.pfb"
+        ]
+      },
+      {
+        "name": "FoxitFixedBold.pfb",
+        "bytes": 18055,
+        "sha256": "f1b7159702973f54fc86254ea38bcf3712b2a736eb3a0995751e9f4bb45ad603",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitFixedBold.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitFixedBold.pfb",
+          "/out/renderer/standard_fonts/FoxitFixedBold.pfb"
+        ]
+      },
+      {
+        "name": "FoxitFixedBoldItalic.pfb",
+        "bytes": 19151,
+        "sha256": "8a000945843bd31add06aee63bf9fd41b7578b4f3242a4b7cd46349ad9d24d4d",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitFixedBoldItalic.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitFixedBoldItalic.pfb",
+          "/out/renderer/standard_fonts/FoxitFixedBoldItalic.pfb"
+        ]
+      },
+      {
+        "name": "FoxitFixedItalic.pfb",
+        "bytes": 18746,
+        "sha256": "5007faf8320fa1fcc08b8894b356ad976f60b992ba29ee5272578bbdebaf3876",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitFixedItalic.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitFixedItalic.pfb",
+          "/out/renderer/standard_fonts/FoxitFixedItalic.pfb"
+        ]
+      },
+      {
+        "name": "FoxitSerif.pfb",
+        "bytes": 19469,
+        "sha256": "4f57d2b9d884af8f907bf22df6019b52d86cbf6214fdbd02b1ae05472a543f35",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitSerif.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitSerif.pfb",
+          "/out/renderer/standard_fonts/FoxitSerif.pfb"
+        ]
+      },
+      {
+        "name": "FoxitSerifBold.pfb",
+        "bytes": 19395,
+        "sha256": "0bdf4b04e964139818d51eda03d566ba999fc3ba2421b1c6c51f9dc969022e80",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitSerifBold.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitSerifBold.pfb",
+          "/out/renderer/standard_fonts/FoxitSerifBold.pfb"
+        ]
+      },
+      {
+        "name": "FoxitSerifBoldItalic.pfb",
+        "bytes": 20733,
+        "sha256": "a406cac82583bf98175cb62c87ed5e95c45fbb34eece63a10b0a13e793cb2e10",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitSerifBoldItalic.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitSerifBoldItalic.pfb",
+          "/out/renderer/standard_fonts/FoxitSerifBoldItalic.pfb"
+        ]
+      },
+      {
+        "name": "FoxitSerifItalic.pfb",
+        "bytes": 21227,
+        "sha256": "610ae0687198045c4db5d1a6650fd5e92536631706382eb8b72e38df578d0ae9",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitSerifItalic.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitSerifItalic.pfb",
+          "/out/renderer/standard_fonts/FoxitSerifItalic.pfb"
+        ]
+      },
+      {
+        "name": "FoxitSymbol.pfb",
+        "bytes": 16729,
+        "sha256": "47967d055530e7357088a08403115425643ec2cdfd6201ba8af0fbd7116c1539",
+        "paths": [
+          "/node_modules/pdfjs-dist/standard_fonts/FoxitSymbol.pfb",
+          "/out/core/node_modules/pdfjs-dist/standard_fonts/FoxitSymbol.pfb",
+          "/out/renderer/standard_fonts/FoxitSymbol.pfb"
+        ]
+      }
+    ]
+  },
+  "bundled": [
+    {
+      "name": "CSL locale（zh-CN、en-US）",
+      "version": "locales@1d8cae8d",
+      "license": "CC-BY-SA-3.0",
+      "ecosystem": "bundled",
+      "kind": "csl-style",
+      "source": {
+        "url": "https://github.com/citation-style-language/locales/tree/1d8cae8dcf374f0afc637d4b2085ccba99efde97",
+        "sha256": "95cebc667f2da8fb5b9864e49941e3f867d59f79feba929bc58e8ed6bfd4d582",
+        "verified": true,
+        "reason": "仅保留两个 locale，按上游 locales@1d8cae8d… 固定；随包哈希与 packages/core/src/citation/assets/MANIFEST.json 一致，由 scripts/build-csl-assets.mjs 校验。本项目不内置引用样式；用户导入的样式由用户自行提供。locale 未修改，保留译者署名与 CC-BY-SA 3.0 声明，并在 legal/csl/README.md 明确署名 CSL 项目及链接 https://citationstyles.org/。"
+      },
+      "licenseFiles": [
+        {
+          "path": "csl/CC-BY-SA-3.0.txt",
+          "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+        },
+        {
+          "path": "csl/README.md",
+          "sha256": "aa83f2536d62bb9ef2fa5a3fd3e86499ae4dbe91a27bdd5aa7f7e53b8e04e397"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "packages/core/src/citation/assets/locales-zh-CN.xml",
+          "bytes": 18641,
+          "sha256": "95cebc667f2da8fb5b9864e49941e3f867d59f79feba929bc58e8ed6bfd4d582"
+        },
+        {
+          "path": "packages/core/src/citation/assets/locales-en-US.xml",
+          "bytes": 32649,
+          "sha256": "ac864c7c21166b4390d82c31792cdc509400727fa0060b43d8aa17e07f9cb079"
+        }
+      ]
+    },
+    {
+      "name": "NSIS 安装器 stub",
+      "version": "NSIS 3.04（electron-builder-binaries 重打包包名 nsis-3.0.4.1）",
+      "license": "zlib/libpng License",
+      "ecosystem": "bundled",
+      "kind": "installer-stub",
+      "source": {
+        "url": "https://github.com/electron-userland/electron-builder-binaries/releases/tag/nsis-3.0.4.1",
+        "sha256": "9877df902530f96357d13a7a31ae2b9df67f48b11ffc9a1700a7c961574ec5fa",
+        "verified": true,
+        "reason": "NSIS 工具包 nsis-3.0.4.1.7z 的 SHA-256 由 app-builder-lib 26.18.0 固定为 9877df90…（本仓库实测缓存文件一致）；makensis /VERSION 实测 v3.04——“3.0.4.1”是 electron-builder-binaries 的包名，不是 NSIS 官方版本号。stub 由该工具包编译进 Studianda-Setup-*.exe，NSIS 官方不单独发布 stub 二进制哈希，故以“官方固定的工具包校验和 + 随包 COPYING 原文”锚定来源。"
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/nsis-COPYING.txt",
+          "sha256": "3c8de989f6504d52f5f8dfafedb6668cd47201f5d01f1319570727c091425dd6"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "legal/upstream/official/nsis-COPYING.txt",
+          "bytes": 15488,
+          "sha256": "3c8de989f6504d52f5f8dfafedb6668cd47201f5d01f1319570727c091425dd6"
+        }
+      ]
+    },
+    {
+      "name": "nsis7z.dll",
+      "version": "19.00（Nsis7z 19.00，基于 7-Zip 19.00）",
+      "license": "7-Zip License（GNU LGPL-2.1+ 及 BSD 条款，含 unRAR 限制）",
+      "ecosystem": "bundled",
+      "kind": "installer-plugin",
+      "source": {
+        "url": "https://nsis.sourceforge.io/Nsis7z_plug-in",
+        "sha256": null,
+        "verified": false,
+        "reason": "7-Zip 官方不发布源码归档或二进制的 SHA-256，也没有可对照的官方签名清单；本项目使用 electron-builder 官方固定校验和的 nsis-resources-3.4.1.7z（其 SHA-256 由 app-builder-lib 26.18.0 固定为 593a9a92…），预编译 DLL 只存在于安装器/工具缓存中，仓库内保留的是 7-Zip 19.00 官方源码归档、nsis7z 源码与许可原文。source.observed 记录随包 DLL 的哈希（与缓存逐字节一致，安装器内实测同哈希），重新打包后若变化说明上游资源包被替换，需重新核对。",
+        "observed": [
+          {
+            "file": "plugins/x86-unicode/nsis7z.dll",
+            "bytes": 434176,
+            "sha256": "B393F05E8FF919EF071181050E1873C9A776E1A0AE8329AEFFF7007D0CADF592"
+          }
+        ]
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/nsis7z/LICENSE.txt",
+          "sha256": "ce1b78c504c4f3d51cc93bc4a8c7f487425361ee0b7df60949f443f9d092be0e"
+        },
+        {
+          "path": "upstream/official/nsis7z/LGPL-2.1.txt",
+          "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+        },
+        {
+          "path": "upstream/official/nsis7z/unRAR-LICENSE.txt",
+          "sha256": "17bd9fa4399092c777536fff045b41df76ec9d2ac4c9b8e7345d3b8b6ccc7976"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "legal/upstream/official/nsis7z/7z1900-src.7z",
+          "bytes": 1071569,
+          "sha256": "9ba70a5e8485cf9061b30a2a84fe741de5aeb8dd271aab8889da0e9b3bf1868e"
+        },
+        {
+          "path": "legal/upstream/official/nsis7z/source/nsis7z/CPP/7zip/Bundles/Nsis7z/nsis7z.cpp",
+          "bytes": 3427,
+          "sha256": "fb9d9640fb5a62d0c549f813433fb8a90080e6f1c620574430e795a3215401e5"
+        }
+      ]
+    },
+    {
+      "name": "StdUtils.dll",
+      "version": "1.1.4.0",
+      "license": "GNU LGPL-2.1-or-later",
+      "ecosystem": "bundled",
+      "kind": "installer-plugin",
+      "source": {
+        "url": "https://github.com/lordmulder/stdutils",
+        "sha256": null,
+        "verified": false,
+        "reason": "上游发布 tag 1.14 的源码，但不发布 DLL 的官方 SHA-256；仓库内保存了对应源码、LGPL 原文与作者澄清说明。DLL 来自 electron-builder 官方固定校验和的 nsis-resources-3.4.1.7z（SHA-256 由 app-builder-lib 26.18.0 固定为 593a9a92…），source.observed 为随包 DLL 哈希（与缓存逐字节一致，安装器内实测同哈希）。",
+        "observed": [
+          {
+            "file": "plugins/x86-unicode/StdUtils.dll",
+            "bytes": 102400,
+            "sha256": "B72E9013A6204E9F01076DC38DABBF30870D44DFC66962ADBF73619D4331601E"
+          }
+        ]
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/nsis-plugins/stdutils/LICENSE-LGPL-2.1.txt",
+          "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+        },
+        {
+          "path": "upstream/official/nsis-plugins/stdutils/LICENSE-CLARIFICATION.txt",
+          "sha256": "49287ffa37d51910a8cb595d7ab64ebd2d42525384b16d4322783a0e57a77194"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "legal/upstream/official/nsis-plugins/stdutils/source/Contrib/StdUtils/StdUtils.vcxproj",
+          "bytes": 17452,
+          "sha256": "c98d65364f46c8c040a4cea7294a83f03db8c4e86f2a8e98b91a3d8d29fbbd25"
+        },
+        {
+          "path": "legal/upstream/official/nsis-plugins/stdutils/source/Contrib/StdUtils/src/StdUtils.cpp",
+          "bytes": 35788,
+          "sha256": "51e50866c2e10d449a478fb13d4bbbf83228de002c914f4386f0a0f07666cae8"
+        }
+      ]
+    },
+    {
+      "name": "UAC.dll",
+      "version": "0.2.4c",
+      "license": "ZLIB/LIBPNG License",
+      "ecosystem": "bundled",
+      "kind": "installer-plugin",
+      "source": {
+        "url": "https://nsis.sourceforge.io/UAC_plug-in",
+        "sha256": null,
+        "verified": true,
+        "reason": "上游只发布 UAC 源码包（内附预编译 x86-unicode/UAC.dll），未发布 SHA-256；仓库保存的上游源码树 DLL（14,848 B，2F7F8FC0…）与安装器内实际 DLL 逐字节一致（可机器对账），且来源工具包 nsis-resources-3.4.1.7z 的 SHA-256 由 app-builder-lib 26.18.0 固定为 593a9a92…，故本条目可核对来源与实物。",
+        "observed": [
+          {
+            "file": "plugins/x86-unicode/UAC.dll",
+            "bytes": 14848,
+            "sha256": "2F7F8FC05DC4FD0D5CDA501B47E4433357E887BBFED7292C028D99C73B52DC08"
+          }
+        ]
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/nsis-plugins/uac/LICENSE.txt",
+          "sha256": "dc66200eed16adc58e24a2a69403b304f8e025ba1967fc0d1aa9ef130d4ab412"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "legal/upstream/official/nsis-plugins/uac/source/Plugins/x86-unicode/UAC.dll",
+          "bytes": 14848,
+          "sha256": "2f7f8fc05dc4fd0d5cda501b47e4433357e887bbfed7292c028d99c73b52dc08"
+        },
+        {
+          "path": "legal/upstream/official/nsis-plugins/uac/source/uac.cpp",
+          "bytes": 32448,
+          "sha256": "b45231631d8871872c482b4268bafa206fc601ad49f4742edeb65d65709db976"
+        }
+      ]
+    },
+    {
+      "name": "elevate.exe",
+      "version": "Elevate 1.0.0.2894（随 NSIS 3.04 / electron-builder nsis-resources 3.4.1 提供）",
+      "license": "MIT",
+      "ecosystem": "bundled",
+      "kind": "installer-helper",
+      "source": {
+        "url": "https://github.com/electron-userland/electron-builder-binaries/releases/tag/nsis-3.0.4.1",
+        "sha256": null,
+        "verified": false,
+        "reason": "elevate.exe 是 NSIS 发行包附带的提权辅助程序（二进制 VersionInfo：Elevate 1.0.0.2894，Copyright (C) 2007 Johannes Passing；MIT）；随包 resources/elevate.exe 的哈希由生成器现算（9b1fbf0c…），与 electron-builder NSIS 工具缓存（nsis-3.0.4.1.7z，其 SHA-256 由 app-builder-lib 固定为 9877df90…）中的同名文件一致；上游未单独发布 elevate.exe 的官方 SHA-256，故来源哈希标注为未核对（B 级证据）。"
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/elevate-MIT.txt",
+          "sha256": "1fa4d7c156bf8f9fadff2980ba23a8dd89d5476fcd520e0aeb8f43fd2187271b"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/elevate.exe",
+          "bytes": 107520,
+          "sha256": "9b1fbf0c11c520ae714af8aa9af12cfd48503eedecd7398d8992ee94d1b4dc37"
+        },
+        {
+          "path": "legal/upstream/official/elevate-MIT.txt",
+          "bytes": 1059,
+          "sha256": "1fa4d7c156bf8f9fadff2980ba23a8dd89d5476fcd520e0aeb8f43fd2187271b"
+        }
+      ]
+    },
+    {
+      "name": "@napi-rs/canvas 预编译原生二进制（Skia / ICU / SBOM 142 个组件）",
+      "version": "1.0.13",
+      "license": "MIT（@napi-rs/canvas）及 SBOM 内各组件自身许可证（BSD-3-Clause、MPL-2.0、Apache-2.0 等）",
+      "ecosystem": "bundled",
+      "kind": "native-addon-binary",
+      "source": {
+        "url": "https://www.npmjs.com/package/@napi-rs/canvas-win32-x64-msvc/v/1.0.13",
+        "sha256": "61c3c58b03c786877a4a493c48151b2dcadb1f3043b8f8be1d350b045207f501",
+        "verified": true,
+        "reason": "包内 sbom.cdx.json 与仓库 legal/upstream/official/napi-canvas/sbom.cdx.json 及安装包内副本逐字节一致（source.sha256 即该 SBOM 的哈希）；SBOM 的 142 个组件、逐组件许可证类型与来源见同目录 COMPONENTS.json / COMPONENT-LICENSES.md。"
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/napi-canvas/Skia-LICENSE.txt",
+          "sha256": "5f787c1dee3c56547f09ccc2906ab5f5293c4d8dd6c8654e573216c38e908dbd"
+        },
+        {
+          "path": "upstream/official/napi-canvas/ICU-LICENSE.txt",
+          "sha256": "e09827667e0bb3c808b2a463548ba814a5e6249b67353234d70c8dfc2bcc417d"
+        },
+        {
+          "path": "upstream/official/napi-canvas/MPL-2.0.txt",
+          "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+        },
+        {
+          "path": "upstream/official/repos/Brooooooklyn_canvas-LICENSE.txt",
+          "sha256": "0b8e3b4f0042f33677406344854c1dcce3a2878eb3a3f6baee58c6f5752655ce"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/app.asar.unpacked/node_modules/@napi-rs/canvas-win32-x64-msvc/skia.win32-x64-msvc.node",
+          "bytes": 28806656,
+          "sha256": "5d00cf716176a32c2a289f48cad19637131fe7de394c4fed58ae48043325943a"
+        },
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/app.asar.unpacked/node_modules/@napi-rs/canvas-win32-x64-msvc/icudtl.dat",
+          "bytes": 10876560,
+          "sha256": "9f48c7f9c7c94d516a14870707e910ab94d75ae640ff6842c4af53276cd26ebe"
+        },
+        {
+          "path": "legal/upstream/official/napi-canvas/sbom.cdx.json",
+          "bytes": 92909,
+          "sha256": "61c3c58b03c786877a4a493c48151b2dcadb1f3043b8f8be1d350b045207f501"
+        },
+        {
+          "path": "legal/upstream/official/napi-canvas/COMPONENTS.json",
+          "bytes": 42045,
+          "sha256": "31e59b6d97b44723cdbeea7e1c0f18aa3dbda5736e8f31cd232e10e77f40a0d4"
+        }
+      ]
+    },
+    {
+      "name": "MPL-2.0 组件源码归档（cssparser / cssparser-macros / dtoa-short / selectors）",
+      "version": "cssparser 0.38.0、cssparser-macros 0.7.0、dtoa-short 0.3.5、selectors 0.41.0",
+      "license": "MPL-2.0",
+      "ecosystem": "bundled",
+      "kind": "source-archive",
+      "source": {
+        "url": "https://crates.io/api/v1/crates/cssparser/0.38.0/download",
+        "sha256": null,
+        "verified": true,
+        "reason": "四个 .crate 为 crates.io 官方发布包（未修改的 Source Code Form），下载 URL 与 SHA-256 记录于 mpl-sources/README.md，随安装包 resources/legal/ 一并分发；artifacts 中的哈希由生成器现算，可与该 README 对照。"
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/napi-canvas/MPL-2.0.txt",
+          "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "legal/upstream/official/napi-canvas/mpl-sources/cssparser-0.38.0.crate",
+          "bytes": 57272,
+          "sha256": "11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59"
+        },
+        {
+          "path": "legal/upstream/official/napi-canvas/mpl-sources/cssparser-macros-0.7.0.crate",
+          "bytes": 8167,
+          "sha256": "10a2a99df6e410a8ff4245aa2006499ea662245f967cc7c0a38c83ef8eb44dbf"
+        },
+        {
+          "path": "legal/upstream/official/napi-canvas/mpl-sources/dtoa-short-0.3.5.crate",
+          "bytes": 8287,
+          "sha256": "cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87"
+        },
+        {
+          "path": "legal/upstream/official/napi-canvas/mpl-sources/selectors-0.41.0.crate",
+          "bytes": 69626,
+          "sha256": "8322aebea94a6cc288ff884e8a49bdbceef60206c400c6c46d22e62fc4fd91a6"
+        },
+        {
+          "path": "legal/upstream/official/napi-canvas/mpl-sources/README.md",
+          "bytes": 3378,
+          "sha256": "4c0077f40ee90a3a6345c80e0895fbcadf93a4ada50b2cf4600dfaae3593c40c"
+        }
+      ]
+    },
+    {
+      "name": "tesseract.js-core WASM（内嵌 Tesseract / Leptonica / libjpeg (IJG) / libpng / libtiff / libwebp / giflib / openlibm / zlib）",
+      "version": "tesseract.js-core 7.0.0",
+      "license": "Apache-2.0（tesseract.js-core）及内嵌组件各自许可证",
+      "ecosystem": "bundled",
+      "kind": "wasm-runtime",
+      "source": {
+        "url": "https://github.com/naptha/tesseract.js-core/tree/v7.0.0",
+        "sha256": null,
+        "verified": true,
+        "reason": "随包（app.asar.unpacked）的六个 WASM 与 pnpm 安装的 tesseract.js-core@7.0.0 官方 npm 发行物逐字节一致；九个内嵌组件的许可证原文 URL 与 SHA-256 记录于 upstream/official/tesseract-core/SOURCES.json，artifacts 哈希可与仓库文件对照。Tesseract 为上游为 WebAssembly 适配而修改的分支，本项目未修改该 WASM。"
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/tesseract-core/tesseract-LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "upstream/official/tesseract-core/DanBloomberg-leptonica.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "path": "upstream/official/tesseract-core/giflib-COPYING.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "path": "upstream/official/tesseract-core/libjpeg-README-IJG.txt",
+          "sha256": "c791da525733040e622ed257c7b096b8f5191b332604ead0c6bc2b54cbd8e0d1"
+        },
+        {
+          "path": "upstream/official/tesseract-core/libpng-LICENSE.txt",
+          "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526"
+        },
+        {
+          "path": "upstream/official/tesseract-core/libtiff-LICENSE.md",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "path": "upstream/official/tesseract-core/libwebp-COPYING.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "path": "upstream/official/tesseract-core/openlibm-LICENSE.md",
+          "sha256": "b1843fbf5b03f519a5f0a44fce751bdd1022ae7148614923f9d6293e17a18b17"
+        },
+        {
+          "path": "upstream/official/tesseract-core/zlib-LICENSE.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/app.asar.unpacked/out/core/node_modules/tesseract.js-core/tesseract-core.wasm",
+          "bytes": 3449168,
+          "sha256": "c7f5ace62ac0ad065e71e9c6725f1d7cdf82e7eda8fba532cbb9563964da7098"
+        },
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/app.asar.unpacked/out/core/node_modules/tesseract.js-core/tesseract-core-simd.wasm",
+          "bytes": 3451410,
+          "sha256": "7d237a13edfeb0fa2f104744fccde0a00e0c076c3e23b7a8fc7af75ec9af2c3e"
+        },
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/app.asar.unpacked/out/core/node_modules/tesseract.js-core/tesseract-core-lstm.wasm",
+          "bytes": 2855361,
+          "sha256": "66b17df6e20c5329a17ffa9c202a47eaa3e32500b253d4c7f38e7f2bc01457c3"
+        },
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/app.asar.unpacked/out/core/node_modules/tesseract.js-core/tesseract-core-simd-lstm.wasm",
+          "bytes": 2857601,
+          "sha256": "34e8d50cac216427d86bf397d610fdd9f49492539bbcdfbfccc4eda20c810bea"
+        },
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/app.asar.unpacked/out/core/node_modules/tesseract.js-core/tesseract-core-relaxedsimd.wasm",
+          "bytes": 3456075,
+          "sha256": "45f8c9b516df326b6ae6b493ed3a6289df5cbd10490e7b6ff8bf5b12ea42d1da"
+        },
+        {
+          "path": "apps/desktop/release/win-unpacked/resources/app.asar.unpacked/out/core/node_modules/tesseract.js-core/tesseract-core-relaxedsimd-lstm.wasm",
+          "bytes": 2862266,
+          "sha256": "7985c92d4c64e7267d24cadffe1b2a1da6bf8aa55fdcaf953fe94fe122a24545"
+        }
+      ]
+    },
+    {
+      "name": "PDF.js WASM 解码器（JBIG2 / OpenJPEG / QCMS）",
+      "version": "6.4.299（pdfjs-dist）",
+      "license": "Apache-2.0 / BSD-3-Clause / MIT 等（逐组件见 PDFJS-WASM-THIRD-PARTY.md）",
+      "ecosystem": "bundled",
+      "kind": "wasm-runtime",
+      "source": {
+        "url": "https://www.npmjs.com/package/pdfjs-dist/v/6.4.299",
+        "sha256": null,
+        "verified": true,
+        "reason": "三个 WASM 是 pdfjs-dist@6.4.299 官方 npm 包内的资源，随包位于 app.asar 的 /node_modules/pdfjs-dist/wasm/ 与 /out/core/node_modules/pdfjs-dist/wasm/，生成器从实际 app.asar 解出后算哈希；九份许可证/版权文本的 URL 与 SHA-256 记录于 upstream/official/pdfjs-wasm/SOURCES.json。"
+      },
+      "licenseFiles": [
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_JBIG2",
+          "sha256": "9e66b7f1b934a28b37f3bc4dac97915de1674271e79a0a88182a18ed9731b4d1"
+        },
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_OPENJPEG",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        },
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_QCMS",
+          "sha256": "36d847ae882f6574ebc72f56a4f354e4f104fde4a584373496482e97d52d31bc"
+        },
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_CMAPS",
+          "sha256": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2"
+        },
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_FOXIT",
+          "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7"
+        },
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_ICCS",
+          "sha256": "286e4fd7b447330b2c88e23890e3cd0a9d38cb398d4a59cb247f578ccbda3213"
+        },
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_PDFJS_JBIG2",
+          "sha256": "aad3cce09842e00e9e11ad5e8fef8cc02fbc3a3768fe2f007443b9cee37aaee5"
+        },
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_PDFJS_OPENJPEG",
+          "sha256": "717fc62da03292dbb4dd0c8280bd4ce7bb8550dcf31d772bc93455fb50313425"
+        },
+        {
+          "path": "upstream/official/pdfjs-wasm/LICENSE_PDFJS_QCMS",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "/node_modules/pdfjs-dist/wasm/jbig2.wasm",
+          "container": "apps/desktop/release/win-unpacked/resources/app.asar",
+          "bytes": 103671,
+          "sha256": "466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0"
+        },
+        {
+          "path": "/node_modules/pdfjs-dist/wasm/openjpeg.wasm",
+          "container": "apps/desktop/release/win-unpacked/resources/app.asar",
+          "bytes": 251131,
+          "sha256": "95e5002597af0824004aa57b1900fe019715db389e37640b1e58395e42f00cc5"
+        },
+        {
+          "path": "/node_modules/pdfjs-dist/wasm/qcms_bg.wasm",
+          "container": "apps/desktop/release/win-unpacked/resources/app.asar",
+          "bytes": 96589,
+          "sha256": "663d86126d5f5fcb1c61490f94353e2a8375660b8c5498ab3ebab5a34b08800e"
+        }
+      ]
+    }
+  ],
+  "nonNpm": {
+    "entries": 17,
+    "runtime": 2,
+    "bundled": 10,
+    "fonts": 5,
+    "artifacts": 51,
+    "artifactBytes": 169287037,
+    "sourceVerified": 14,
+    "sourceUnverified": 3
+  },
+  "asarFontChecks": {
+    "woff2": 9,
+    "pfbUnique": 10,
+    "pfbCopies": 30
+  },
+  "missing": [],
+  "packages": [
+    {
+      "name": "@napi-rs/canvas",
+      "version": "1.0.13",
+      "license": "MIT",
+      "repository": "git+https://github.com/Brooooooklyn/canvas.git",
+      "homepage": "",
+      "packageJson": "node_modules/@napi-rs/canvas/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@napi-rs_canvas@1.0.13-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "0b8e3b4f0042f33677406344854c1dcce3a2878eb3a3f6baee58c6f5752655ce"
+        }
+      ]
+    },
+    {
+      "name": "@napi-rs/canvas-win32-x64-msvc",
+      "version": "1.0.13",
+      "license": "MIT",
+      "repository": "git+https://github.com/Brooooooklyn/canvas.git",
+      "homepage": "",
+      "packageJson": "node_modules/@napi-rs/canvas-win32-x64-msvc/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@napi-rs_canvas@1.0.13-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "0b8e3b4f0042f33677406344854c1dcce3a2878eb3a3f6baee58c6f5752655ce"
+        }
+      ],
+      "licenseSource": "@napi-rs/canvas@1.0.13"
+    },
+    {
+      "name": "@tanstack/query-core",
+      "version": "5.105.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/TanStack/query.git",
+      "homepage": "https://tanstack.com/query",
+      "packageJson": "node_modules/@tanstack/query-core/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@tanstack_query-core@5.105.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7"
+        }
+      ]
+    },
+    {
+      "name": "@tanstack/react-query",
+      "version": "5.105.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/TanStack/query.git",
+      "homepage": "https://tanstack.com/query",
+      "packageJson": "node_modules/@tanstack/react-query/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@tanstack_react-query@5.105.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7"
+        }
+      ]
+    },
+    {
+      "name": "argparse",
+      "version": "2.0.1",
+      "license": "Python-2.0",
+      "repository": "nodeca/argparse",
+      "homepage": "",
+      "packageJson": "node_modules/argparse/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/argparse@2.0.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "de4d1f2d2ad5ad0cfd1657a106476b31cb5db5ef9d1ff842b237c0c81f0c8a23"
+        }
+      ]
+    },
+    {
+      "name": "builder-util-runtime",
+      "version": "9.7.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/electron-userland/electron-builder.git",
+      "homepage": "https://github.com/electron-userland/electron-builder",
+      "packageJson": "node_modules/builder-util-runtime/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/builder-util-runtime@9.7.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "bed8d0ab3e6031817f775a641ff37313b0f5591bc8ba0ed79b978dafbd4231ce"
+        }
+      ]
+    },
+    {
+      "name": "debug",
+      "version": "4.4.3",
+      "license": "MIT",
+      "repository": "git://github.com/debug-js/debug.git",
+      "homepage": "",
+      "packageJson": "node_modules/debug/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/debug@4.4.3-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95"
+        }
+      ]
+    },
+    {
+      "name": "electron-updater",
+      "version": "6.8.11",
+      "license": "MIT",
+      "repository": "git+https://github.com/electron-userland/electron-builder.git",
+      "homepage": "https://github.com/electron-userland/electron-builder",
+      "packageJson": "node_modules/electron-updater/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/electron-updater@6.8.11-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "bed8d0ab3e6031817f775a641ff37313b0f5591bc8ba0ed79b978dafbd4231ce"
+        }
+      ]
+    },
+    {
+      "name": "fs-extra",
+      "version": "10.1.0",
+      "license": "MIT",
+      "repository": "https://github.com/jprichardson/node-fs-extra",
+      "homepage": "https://github.com/jprichardson/node-fs-extra",
+      "packageJson": "node_modules/fs-extra/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fs-extra@10.1.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "1e76029602ae9b21cc4e612db2496d92febed882ba13ba745f8b3309e85f9d39"
+        }
+      ]
+    },
+    {
+      "name": "graceful-fs",
+      "version": "4.2.11",
+      "license": "ISC",
+      "repository": "https://github.com/isaacs/node-graceful-fs",
+      "homepage": "",
+      "packageJson": "node_modules/graceful-fs/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/graceful-fs@4.2.11-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "f65c5d9f22a317b2a10803bd1868461ce6499c2ed7217bc80c0cc772a748789c"
+        }
+      ]
+    },
+    {
+      "name": "jiti",
+      "version": "2.7.0",
+      "license": "MIT",
+      "repository": "unjs/jiti",
+      "homepage": "",
+      "packageJson": "node_modules/jiti/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/jiti@2.7.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "46231df5a7733c3f52f11b71f3df61813007745b62b09031acfb45fb42d75082"
+        }
+      ]
+    },
+    {
+      "name": "js-yaml",
+      "version": "4.3.2",
+      "license": "MIT",
+      "repository": "nodeca/js-yaml",
+      "homepage": "",
+      "packageJson": "node_modules/js-yaml/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/js-yaml@4.3.2-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550"
+        }
+      ]
+    },
+    {
+      "name": "jsonfile",
+      "version": "6.2.1",
+      "license": "MIT",
+      "repository": "git@github.com:jprichardson/node-jsonfile.git",
+      "homepage": "",
+      "packageJson": "node_modules/jsonfile/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/jsonfile@6.2.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "a9801fb52ba22ef808682a094da8a7a480584b7ed0dfd0d888ab543616335031"
+        }
+      ]
+    },
+    {
+      "name": "lazy-val",
+      "version": "1.0.5",
+      "license": "MIT",
+      "repository": "develar/lazy-val",
+      "homepage": "https://github.com/develar/lazy-val",
+      "packageJson": "node_modules/lazy-val/package.json",
+      "licenseFiles": [
+        {
+          "path": "upstream/LazyVal-MIT.txt",
+          "entry": "upstream/LazyVal-MIT.txt",
+          "sha256": "9ac1ccdcd2145b15a7eb069ccecbb285871bb5ff31dae58adf3a6165199d48e6"
+        }
+      ],
+      "licenseSource": "upstream/LazyVal-MIT.txt"
+    },
+    {
+      "name": "lodash.escaperegexp",
+      "version": "4.1.2",
+      "license": "MIT",
+      "repository": "lodash/lodash",
+      "homepage": "https://lodash.com/",
+      "packageJson": "node_modules/lodash.escaperegexp/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/lodash.escaperegexp@4.1.2-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "ffd8b33b354585f4ce119f19c53728281e48a97b074491eb6bf6d5c5ff305272"
+        }
+      ]
+    },
+    {
+      "name": "lodash.isequal",
+      "version": "4.5.0",
+      "license": "MIT",
+      "repository": "lodash/lodash",
+      "homepage": "https://lodash.com/",
+      "packageJson": "node_modules/lodash.isequal/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/lodash.isequal@4.5.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "e159c6d48c989185448658f276375bfb2300362ec6d4ae5525a2d49c4bcb947d"
+        }
+      ]
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "repository": "vercel/ms",
+      "homepage": "",
+      "packageJson": "node_modules/ms/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/ms@2.1.3-license.md",
+          "entry": "license.md",
+          "sha256": "1662fae9b5314d11cf51284e2dcd1f006a354f7343f08712a730fcff9a359801"
+        }
+      ]
+    },
+    {
+      "name": "pdfjs-dist",
+      "version": "6.4.299",
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/mozilla/pdf.js.git",
+      "homepage": "https://mozilla.github.io/pdf.js/",
+      "packageJson": "node_modules/pdfjs-dist/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-cmaps_LICENSE",
+          "entry": "cmaps/LICENSE",
+          "sha256": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-iccs_LICENSE",
+          "entry": "iccs/LICENSE",
+          "sha256": "286e4fd7b447330b2c88e23890e3cd0a9d38cb398d4a59cb247f578ccbda3213"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-standard_fonts_LICENSE_FOXIT",
+          "entry": "standard_fonts/LICENSE_FOXIT",
+          "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-wasm_LICENSE_JBIG2",
+          "entry": "wasm/LICENSE_JBIG2",
+          "sha256": "9e66b7f1b934a28b37f3bc4dac97915de1674271e79a0a88182a18ed9731b4d1"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-wasm_LICENSE_OPENJPEG",
+          "entry": "wasm/LICENSE_OPENJPEG",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-wasm_LICENSE_PDFJS_JBIG2",
+          "entry": "wasm/LICENSE_PDFJS_JBIG2",
+          "sha256": "aad3cce09842e00e9e11ad5e8fef8cc02fbc3a3768fe2f007443b9cee37aaee5"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-wasm_LICENSE_PDFJS_OPENJPEG",
+          "entry": "wasm/LICENSE_PDFJS_OPENJPEG",
+          "sha256": "717fc62da03292dbb4dd0c8280bd4ce7bb8550dcf31d772bc93455fb50313425"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-wasm_LICENSE_PDFJS_QCMS",
+          "entry": "wasm/LICENSE_PDFJS_QCMS",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        },
+        {
+          "path": "licenses/pdfjs-dist@6.4.299-wasm_LICENSE_QCMS",
+          "entry": "wasm/LICENSE_QCMS",
+          "sha256": "36d847ae882f6574ebc72f56a4f354e4f104fde4a584373496482e97d52d31bc"
+        }
+      ]
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "repository": "https://github.com/react/react.git",
+      "homepage": "https://react.dev/",
+      "packageJson": "node_modules/react/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/react@19.3.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "repository": "https://github.com/react/react.git",
+      "homepage": "https://react.dev/",
+      "packageJson": "node_modules/react-dom/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/react-dom@19.3.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "name": "sax",
+      "version": "1.6.1",
+      "license": "BlueOak-1.0.0",
+      "repository": "git+ssh://git@github.com/isaacs/sax-js.git",
+      "homepage": "",
+      "packageJson": "node_modules/sax/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/sax@1.6.1-LICENSE.md",
+          "entry": "LICENSE.md",
+          "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+        }
+      ]
+    },
+    {
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "repository": "https://github.com/react/react.git",
+      "homepage": "https://react.dev/",
+      "packageJson": "node_modules/scheduler/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/scheduler@0.28.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "version": "7.7.4",
+      "license": "ISC",
+      "repository": "git+https://github.com/npm/node-semver.git",
+      "homepage": "",
+      "packageJson": "node_modules/semver/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/semver@7.7.4-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+        }
+      ]
+    },
+    {
+      "name": "tiny-typed-emitter",
+      "version": "2.1.0",
+      "license": "MIT",
+      "repository": "https://github.com/binier/tiny-typed-emitter.git",
+      "homepage": "",
+      "packageJson": "node_modules/tiny-typed-emitter/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/tiny-typed-emitter@2.1.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "4b3faf884ee71eec3df920b66c98fc6618af28e824cf3a32ef3d8774048cc76d"
+        }
+      ]
+    },
+    {
+      "name": "universalify",
+      "version": "2.0.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/RyanZim/universalify.git",
+      "homepage": "https://github.com/RyanZim/universalify#readme",
+      "packageJson": "node_modules/universalify/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/universalify@2.0.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "3fda5977c0904e226190b4e21d64340c1731e2142d6fe5f3dee0090a216b8b63"
+        }
+      ]
+    },
+    {
+      "name": "zod",
+      "version": "4.6.7",
+      "license": "MIT",
+      "repository": "git+https://github.com/colinhacks/zod.git",
+      "homepage": "https://zod.dev",
+      "packageJson": "node_modules/zod/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/zod@4.6.7-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
+        }
+      ]
+    },
+    {
+      "name": "zustand",
+      "version": "5.0.16",
+      "license": "MIT",
+      "repository": "git+https://github.com/pmndrs/zustand.git",
+      "homepage": "https://github.com/pmndrs/zustand",
+      "packageJson": "node_modules/zustand/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/zustand@5.0.16-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "c1e6e266563517467b1bf874817d23e426f3149252bd7d42758cd697514b8417"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/ajv-compiler",
+      "version": "4.0.7",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/ajv-compiler.git",
+      "homepage": "https://github.com/fastify/ajv-compiler#readme",
+      "packageJson": "out/core/node_modules/@fastify/ajv-compiler/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_ajv-compiler@4.0.7-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "e2d09f74a77005e85e9f9bd501e3b7599ccae19d918538461196dde42f7f1b97"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/busboy",
+      "version": "3.2.4",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/busboy.git",
+      "homepage": "https://github.com/fastify/busboy#readme",
+      "packageJson": "out/core/node_modules/@fastify/busboy/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_busboy@3.2.4-deps_dicer_LICENSE",
+          "entry": "deps/dicer/LICENSE",
+          "sha256": "d06b5d27bbbbe22c36b1fd88406b1208876e2d37d795f5b8eaed951a459a3111"
+        },
+        {
+          "path": "licenses/@fastify_busboy@3.2.4-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "07544f419a6479527aeb8b012e95ff51f2f9a374e901d1af9668ebd0583003ec"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/deepmerge",
+      "version": "3.2.4",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/deepmerge.git",
+      "homepage": "https://github.com/fastify/deepmerge#readme",
+      "packageJson": "out/core/node_modules/@fastify/deepmerge/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_deepmerge@3.2.4-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "e2d09f74a77005e85e9f9bd501e3b7599ccae19d918538461196dde42f7f1b97"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/error",
+      "version": "4.2.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify-error.git",
+      "homepage": "https://github.com/fastify/fastify-error#readme",
+      "packageJson": "out/core/node_modules/@fastify/error/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_error@4.2.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "8d3c1dd501e056405ab56f4ad87b987070d55d1fe814616584ec2360045f9017"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/fast-json-stringify-compiler",
+      "version": "5.1.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fast-json-stringify-compiler.git",
+      "homepage": "https://github.com/fastify/fast-json-stringify-compiler#readme",
+      "packageJson": "out/core/node_modules/@fastify/fast-json-stringify-compiler/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_fast-json-stringify-compiler@5.1.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "e2d09f74a77005e85e9f9bd501e3b7599ccae19d918538461196dde42f7f1b97"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/forwarded",
+      "version": "3.1.2",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/forwarded.git",
+      "homepage": "https://github.com/fastify/forwarded#readme",
+      "packageJson": "out/core/node_modules/@fastify/forwarded/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_forwarded@3.1.2-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "9276503e39bdcaad7d26993fae17b1e82d7ef65cf0fe0ae54c361bbc6cbc33da"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/merge-json-schemas",
+      "version": "0.2.2",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/merge-json-schemas.git",
+      "homepage": "https://github.com/fastify/merge-json-schemas#readme",
+      "packageJson": "out/core/node_modules/@fastify/merge-json-schemas/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_merge-json-schemas@0.2.2-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "6881fdd0f607b4f202c5421b0e6de1cf72041e0207b73681bbf6509fe7b86c44"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/multipart",
+      "version": "10.1.6",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify-multipart.git",
+      "homepage": "https://github.com/fastify/fastify-multipart#readme",
+      "packageJson": "out/core/node_modules/@fastify/multipart/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_multipart@10.1.6-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "ba9677e5a34c2738c26b36bb478f95e0369cac48fbe68a01a91fd5c7972f2043"
+        }
+      ]
+    },
+    {
+      "name": "@fastify/proxy-addr",
+      "version": "5.1.2",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/proxy-addr.git",
+      "homepage": "https://github.com/fastify/proxy-addr#readme",
+      "packageJson": "out/core/node_modules/@fastify/proxy-addr/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@fastify_proxy-addr@5.1.2-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "4ffb54af38f35ca8005893c382e19f3c3e919c499d50804c00d3c124bc6508f4"
+        }
+      ]
+    },
+    {
+      "name": "@pdf-lib/standard-fonts",
+      "version": "1.0.0",
+      "license": "MIT",
+      "repository": "https://github.com/Hopding/standard-fonts.git",
+      "homepage": "https://github.com/Hopding/standard-fonts",
+      "packageJson": "out/core/node_modules/@pdf-lib/standard-fonts/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@pdf-lib_standard-fonts@1.0.0-LICENSE.md",
+          "entry": "LICENSE.md",
+          "sha256": "45cc2bb9957ed43f5c7f5eb1912f9f670730394d614079510477cae626194649"
+        }
+      ]
+    },
+    {
+      "name": "@pdf-lib/upng",
+      "version": "1.0.1",
+      "license": "MIT",
+      "repository": "https://github.com/Hopding/upng",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/@pdf-lib/upng/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@pdf-lib_upng@1.0.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "c1fb8861eca211bf5aea574358aba7039396c0c1824c2a1477cc126d398efd89"
+        }
+      ]
+    },
+    {
+      "name": "@pinojs/redact",
+      "version": "0.4.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/redact.git",
+      "homepage": "https://github.com/pinojs/redact#readme",
+      "packageJson": "out/core/node_modules/@pinojs/redact/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/@pinojs_redact@0.4.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "58d4023bfbed5fb530c5bb8d44641299eac62c850267415ec939cc42dea87e4f"
+        }
+      ]
+    },
+    {
+      "name": "abstract-logging",
+      "version": "2.0.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/jsumners/abstract-logging.git",
+      "homepage": "https://github.com/jsumners/abstract-logging#readme",
+      "packageJson": "out/core/node_modules/abstract-logging/package.json",
+      "licenseFiles": [
+        {
+          "path": "upstream/AbstractLogging-MIT.txt",
+          "entry": "upstream/AbstractLogging-MIT.txt",
+          "sha256": "a6897ffbc458558febc5e6b5b6eacaed13ebcab8febfdd32d02ec6272ed9dd9c"
+        }
+      ],
+      "licenseSource": "upstream/AbstractLogging-MIT.txt"
+    },
+    {
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/fastify/fast-uri.git",
+      "homepage": "https://github.com/fastify/fast-uri",
+      "packageJson": "out/core/node_modules/ajv/node_modules/fast-uri/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fast-uri@3.1.9-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "b010b0dfdfdb23d7396e03b82cd4621fc9bb8f95d6b0aea70b9c24e12074c786"
+        }
+      ]
+    },
+    {
+      "name": "ajv",
+      "version": "8.20.0",
+      "license": "MIT",
+      "repository": "ajv-validator/ajv",
+      "homepage": "https://ajv.js.org",
+      "packageJson": "out/core/node_modules/ajv/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/ajv@8.20.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "a05350a88e318e4f5f2c2a1ff1e2e88daa4dd38e6e78b71cccae422bdc762cc3"
+        }
+      ]
+    },
+    {
+      "name": "ajv-formats",
+      "version": "3.0.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/ajv-validator/ajv-formats.git",
+      "homepage": "https://github.com/ajv-validator/ajv-formats#readme",
+      "packageJson": "out/core/node_modules/ajv-formats/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/ajv-formats@3.0.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "9df3bb69929a3b650ed73b3bfa1756725aaff0ac296461605753547004eafeaf"
+        }
+      ]
+    },
+    {
+      "name": "atomic-sleep",
+      "version": "1.0.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/davidmarkclements/atomic-sleep.git",
+      "homepage": "https://github.com/davidmarkclements/atomic-sleep#readme",
+      "packageJson": "out/core/node_modules/atomic-sleep/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/atomic-sleep@1.0.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "8d58741278b289a7f4b6dde2d6273fca7711b9849452c477933d1cccd03db1e7"
+        }
+      ]
+    },
+    {
+      "name": "avvio",
+      "version": "9.3.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/avvio.git",
+      "homepage": "https://github.com/fastify/avvio#readme",
+      "packageJson": "out/core/node_modules/avvio/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/avvio@9.3.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "0dae13c0bb4d8c6dc73d7d49ddecdba7f56075975ffb2ee17050c63f3f3666f0"
+        }
+      ]
+    },
+    {
+      "name": "bmp-js",
+      "version": "0.1.0",
+      "license": "MIT",
+      "repository": "https://github.com/shaozilee/bmp-js",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/bmp-js/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/bmp-js@0.1.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "9f165f5bd2b462122cacb8c6dc32028be1abb4d8ad0322e9a332f30b2ebdb833"
+        }
+      ]
+    },
+    {
+      "name": "citeproc",
+      "version": "2.5.0",
+      "license": "CPAL-1.0+ OR AGPL-3.0-or-later",
+      "repository": "https://github.com/zotero/citeproc-js",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/citeproc/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/citeproc@2.5.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "b96ca8e1716f93449b480083c7510c18d129fa9afa4644d62c6347c06177ce30"
+        }
+      ],
+      "licenseMetadata": "CPAL-1.0 OR AGPL-1.0",
+      "licenseNote": "上游 npm package.json 与 registry 写作 CPAL-1.0 OR AGPL-1.0；随包 LICENSE 原文为 CPAL 1.0 或更高版本，或 AGPL 3.0 或更高版本。本项目按 CPAL 1.0 选项分发。"
+    },
+    {
+      "name": "cookie",
+      "version": "2.0.1",
+      "license": "MIT",
+      "repository": "jshttp/cookie",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/cookie/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/cookie@2.0.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "c02110eedc16c7114f1a9bdc026c65626ce1d9c7e27fd51a8e0feee8a48a6858"
+        }
+      ]
+    },
+    {
+      "name": "dequal",
+      "version": "2.0.3",
+      "license": "MIT",
+      "repository": "lukeed/dequal",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/dequal/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/dequal@2.0.3-license",
+          "entry": "license",
+          "sha256": "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae"
+        }
+      ]
+    },
+    {
+      "name": "fast-decode-uri-component",
+      "version": "1.0.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/delvedor/fast-decode-uri-component.git",
+      "homepage": "https://github.com/delvedor/fast-decode-uri-component#readme",
+      "packageJson": "out/core/node_modules/fast-decode-uri-component/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fast-decode-uri-component@1.0.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "27384b39baee4b476fb876670a75f282286fa55658bf0db14639621dd3801c9a"
+        }
+      ]
+    },
+    {
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "license": "MIT",
+      "repository": "git+https://github.com/epoberezkin/fast-deep-equal.git",
+      "homepage": "https://github.com/epoberezkin/fast-deep-equal#readme",
+      "packageJson": "out/core/node_modules/fast-deep-equal/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fast-deep-equal@3.1.3-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+        }
+      ]
+    },
+    {
+      "name": "fast-json-stringify",
+      "version": "7.2.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fast-json-stringify.git",
+      "homepage": "https://github.com/fastify/fast-json-stringify#readme",
+      "packageJson": "out/core/node_modules/fast-json-stringify/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fast-json-stringify@7.2.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "b08de5bb7b21f44a8358edf74febe50c75ef2a1e5470e06c8919eb934cba067c"
+        }
+      ]
+    },
+    {
+      "name": "fast-querystring",
+      "version": "1.1.2",
+      "license": "MIT",
+      "repository": "git+https://github.com/anonrig/fast-querystring.git",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/fast-querystring/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fast-querystring@1.1.2-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "4f8cf48502224399442f7eadd8620d96ef18125f9beb4949c53084ab3b05a4d4"
+        }
+      ]
+    },
+    {
+      "name": "fast-uri",
+      "version": "4.2.3",
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/fastify/fast-uri.git",
+      "homepage": "https://github.com/fastify/fast-uri",
+      "packageJson": "out/core/node_modules/fast-uri/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fast-uri@4.2.3-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "b010b0dfdfdb23d7396e03b82cd4621fc9bb8f95d6b0aea70b9c24e12074c786"
+        }
+      ]
+    },
+    {
+      "name": "fastify",
+      "version": "5.12.7",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify.git",
+      "homepage": "https://fastify.dev/",
+      "packageJson": "out/core/node_modules/fastify/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fastify@5.12.7-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "23c91863859171455a536380991b4160fee4e19e2d8dc353ecf7143cc4e53ca2"
+        }
+      ]
+    },
+    {
+      "name": "fastify-plugin",
+      "version": "6.0.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify-plugin.git",
+      "homepage": "https://github.com/fastify/fastify-plugin#readme",
+      "packageJson": "out/core/node_modules/fastify-plugin/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fastify-plugin@6.0.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "ba9677e5a34c2738c26b36bb478f95e0369cac48fbe68a01a91fd5c7972f2043"
+        }
+      ]
+    },
+    {
+      "name": "fastq",
+      "version": "1.20.3",
+      "license": "ISC",
+      "repository": "git+https://github.com/mcollina/fastq.git",
+      "homepage": "https://github.com/mcollina/fastq#readme",
+      "packageJson": "out/core/node_modules/fastq/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fastq@1.20.3-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "c3367f6d01a79d368fc4fbb41b3615fcd92f243d6597ab96742f6f976f9325af"
+        }
+      ]
+    },
+    {
+      "name": "fflate",
+      "version": "0.8.3",
+      "license": "MIT",
+      "repository": "https://github.com/101arrowz/fflate",
+      "homepage": "https://101arrowz.github.io/fflate",
+      "packageJson": "out/core/node_modules/fflate/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/fflate@0.8.3-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551"
+        }
+      ]
+    },
+    {
+      "name": "find-my-way",
+      "version": "9.10.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/delvedor/find-my-way.git",
+      "homepage": "https://github.com/delvedor/find-my-way#readme",
+      "packageJson": "out/core/node_modules/find-my-way/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/find-my-way@9.10.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "693f9539655acc1847add1ccd364312ba570bf8ce84706b6059e7e0b5ceb90e6"
+        }
+      ]
+    },
+    {
+      "name": "idb-keyval",
+      "version": "6.3.0",
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/jakearchibald/idb-keyval.git",
+      "homepage": "https://github.com/jakearchibald/idb-keyval#readme",
+      "packageJson": "out/core/node_modules/idb-keyval/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/idb-keyval@6.3.0-LICENCE",
+          "entry": "LICENCE",
+          "sha256": "20c27d6339619eeb3113cb865d4e98a3f559e52964fc75caea9cb5fa72674565"
+        },
+        {
+          "path": "licenses/idb-keyval@6.3.0-APACHE-2.0.txt",
+          "entry": "APACHE-2.0.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "name": "ipaddr.js",
+      "version": "2.5.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/whitequark/ipaddr.js.git",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/ipaddr.js/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/ipaddr.js@2.5.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "62568a2d1337b77171ecca9db10579163446de1ba6151678e81f06cdc199971b"
+        }
+      ]
+    },
+    {
+      "name": "is-url",
+      "version": "1.2.4",
+      "license": "MIT",
+      "repository": "https://github.com/segmentio/is-url",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/is-url/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/is-url@1.2.4-LICENSE-MIT",
+          "entry": "LICENSE-MIT",
+          "sha256": "80957b522b0ea4ce24290953d74d818220c804d1f42cad02b8d7da1c12ce1fc1"
+        }
+      ]
+    },
+    {
+      "name": "json-schema-ref-resolver",
+      "version": "3.0.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/json-schema-ref-resolver.git",
+      "homepage": "https://github.com/fastify/json-schema-ref-resolver#readme",
+      "packageJson": "out/core/node_modules/json-schema-ref-resolver/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/json-schema-ref-resolver@3.0.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "8550e7875f553e746be4b2ab732c1574bae2c5bb01cbdbd7423665fcf1c10076"
+        }
+      ]
+    },
+    {
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/epoberezkin/json-schema-traverse.git",
+      "homepage": "https://github.com/epoberezkin/json-schema-traverse#readme",
+      "packageJson": "out/core/node_modules/json-schema-traverse/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/json-schema-traverse@1.0.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+        }
+      ]
+    },
+    {
+      "name": "light-my-request",
+      "version": "6.8.0",
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/fastify/light-my-request.git",
+      "homepage": "https://github.com/fastify/light-my-request#readme",
+      "packageJson": "out/core/node_modules/light-my-request/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/light-my-request@6.8.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "a46f56efbbd8ee5b8f80c8e60b3340f253714e010803b2671180f860222e1317"
+        }
+      ]
+    },
+    {
+      "name": "node-fetch",
+      "version": "2.7.0",
+      "license": "MIT",
+      "repository": "https://github.com/bitinn/node-fetch.git",
+      "homepage": "https://github.com/bitinn/node-fetch",
+      "packageJson": "out/core/node_modules/node-fetch/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/node-fetch@2.7.0-LICENSE.md",
+          "entry": "LICENSE.md",
+          "sha256": "84eaa985e1ef71b8c630e8aba73404c219ff425c6fdb45c62e998b58d4fbdc8e"
+        }
+      ]
+    },
+    {
+      "name": "on-exit-leak-free",
+      "version": "2.1.2",
+      "license": "MIT",
+      "repository": "git+https://github.com/mcollina/on-exit-or-gc.git",
+      "homepage": "https://github.com/mcollina/on-exit-or-gc#readme",
+      "packageJson": "out/core/node_modules/on-exit-leak-free/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/on-exit-leak-free@2.1.2-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "47404ffc18f1267832bc0623857871de5a3a93ebb19693f5e1b963af91fab54b"
+        }
+      ]
+    },
+    {
+      "name": "opencollective-postinstall",
+      "version": "2.0.3",
+      "license": "MIT",
+      "repository": "git+https://github.com/opencollective/opencollective-postinstall.git",
+      "homepage": "https://github.com/opencollective/opencollective-postinstall#readme",
+      "packageJson": "out/core/node_modules/opencollective-postinstall/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/opencollective-postinstall@2.0.3-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "86641df2e1c0c0e655d7eb9962a28e850e80c97c62a29500f2f93ab142c3c8f2"
+        }
+      ]
+    },
+    {
+      "name": "pako",
+      "version": "1.0.11",
+      "license": "(MIT AND Zlib)",
+      "repository": "nodeca/pako",
+      "homepage": "https://github.com/nodeca/pako",
+      "packageJson": "out/core/node_modules/pako/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/pako@1.0.11-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "a04665b3b2de56c66730c1f720f528175739e4104f79073614aa611da1e85539"
+        }
+      ]
+    },
+    {
+      "name": "pdf-lib",
+      "version": "1.17.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/Hopding/pdf-lib.git",
+      "homepage": "https://pdf-lib.js.org",
+      "packageJson": "out/core/node_modules/pdf-lib/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/pdf-lib@1.17.1-LICENSE.md",
+          "entry": "LICENSE.md",
+          "sha256": "f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb"
+        }
+      ]
+    },
+    {
+      "name": "pino",
+      "version": "10.4.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/pino.git",
+      "homepage": "https://getpino.io",
+      "packageJson": "out/core/node_modules/pino/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/pino@10.4.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "03ebd87bfc3fde763e4d698939097903a202163f3365d92d2031a4e63e0c5487"
+        }
+      ]
+    },
+    {
+      "name": "pino-abstract-transport",
+      "version": "3.0.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/pino-abstract-transport.git",
+      "homepage": "https://github.com/pinojs/pino-abstract-transport#readme",
+      "packageJson": "out/core/node_modules/pino-abstract-transport/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/pino-abstract-transport@3.0.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "31f005ecff86a12a1351f4c2cb1133267c0b152546b08cd6fa4bdeb1943e00cd"
+        }
+      ]
+    },
+    {
+      "name": "pino-std-serializers",
+      "version": "7.1.0",
+      "license": "MIT",
+      "repository": "git+ssh://git@github.com/pinojs/pino-std-serializers.git",
+      "homepage": "https://github.com/pinojs/pino-std-serializers#readme",
+      "packageJson": "out/core/node_modules/pino-std-serializers/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/pino-std-serializers@7.1.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "6206673d24786f09656f7a480b7c50af289e9690963aaa135af5b626de5250df"
+        }
+      ]
+    },
+    {
+      "name": "process-warning",
+      "version": "5.1.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/process-warning.git",
+      "homepage": "https://github.com/fastify/fastify-warning#readme",
+      "packageJson": "out/core/node_modules/process-warning/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/process-warning@5.1.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "8d3c1dd501e056405ab56f4ad87b987070d55d1fe814616584ec2360045f9017"
+        }
+      ]
+    },
+    {
+      "name": "quick-format-unescaped",
+      "version": "4.0.4",
+      "license": "MIT",
+      "repository": "git+https://github.com/davidmarkclements/quick-format.git",
+      "homepage": "https://github.com/davidmarkclements/quick-format#readme",
+      "packageJson": "out/core/node_modules/quick-format-unescaped/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/quick-format-unescaped@4.0.4-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "5ac141bfc70bec8f40838502436bfcb85e3f4c24377e41b9ddef07bdd6aa51bc"
+        }
+      ]
+    },
+    {
+      "name": "real-require",
+      "version": "1.0.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/real-require.git",
+      "homepage": "https://github.com/pinojs/real-require",
+      "packageJson": "out/core/node_modules/real-require/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/real-require@1.0.0-LICENSE.md",
+          "entry": "LICENSE.md",
+          "sha256": "cbf263504e800cf09f99962cce8497b76eef79c3526bca434b90c3ef4c17220d"
+        }
+      ]
+    },
+    {
+      "name": "regenerator-runtime",
+      "version": "0.13.11",
+      "license": "MIT",
+      "repository": "https://github.com/facebook/regenerator/tree/main/packages/runtime",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/regenerator-runtime/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/regenerator-runtime@0.13.11-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "51887a3d47051ac2fce1210562e5b9fe0830a8a8fabeb272c2d586eeb18a05fd"
+        }
+      ]
+    },
+    {
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "license": "MIT",
+      "repository": "floatdrop/require-from-string",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/require-from-string/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/require-from-string@2.0.2-license",
+          "entry": "license",
+          "sha256": "6ee0feb1f6ef996ff5a68600f8cf98909cf412d39ef3cdceaefd87d636fa1b7f"
+        }
+      ]
+    },
+    {
+      "name": "ret",
+      "version": "0.5.1",
+      "license": "MIT",
+      "repository": "git://github.com/fent/ret.js.git",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/ret/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/ret@0.5.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "bfc2c678db20d806b3787956f607a1509da5fca45b4d40a97c671cbee737159d"
+        }
+      ]
+    },
+    {
+      "name": "reusify",
+      "version": "1.1.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/mcollina/reusify.git",
+      "homepage": "https://github.com/mcollina/reusify#readme",
+      "packageJson": "out/core/node_modules/reusify/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/reusify@1.1.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "93a1506953b08ad4874e1cc0971a1d2ac387ca510da91e4d05e460a6c4966fa3"
+        }
+      ]
+    },
+    {
+      "name": "rfdc",
+      "version": "1.4.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/davidmarkclements/rfdc.git",
+      "homepage": "https://github.com/davidmarkclements/rfdc#readme",
+      "packageJson": "out/core/node_modules/rfdc/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/rfdc@1.4.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "1ce941682a96c7b898ecd125d0f2e22319758ea6f3adbf498a65d649b0f3f7dd"
+        }
+      ]
+    },
+    {
+      "name": "safe-regex2",
+      "version": "5.1.2",
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/safe-regex2.git",
+      "homepage": "https://github.com/fastify/safe-regex2",
+      "packageJson": "out/core/node_modules/safe-regex2/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/safe-regex2@5.1.2-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "3871c31d0cc373951d836b8bb97275a2227f8af7464df7c51bc3f98769b87653"
+        }
+      ]
+    },
+    {
+      "name": "safe-stable-stringify",
+      "version": "2.5.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/BridgeAR/safe-stable-stringify.git",
+      "homepage": "https://github.com/BridgeAR/safe-stable-stringify#readme",
+      "packageJson": "out/core/node_modules/safe-stable-stringify/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/safe-stable-stringify@2.5.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "3a6d6de49d284a36c5d271ef0e62eca1838cc460dd7630e3f2c347c8f5b2232a"
+        }
+      ]
+    },
+    {
+      "name": "secure-json-parse",
+      "version": "4.1.1",
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/fastify/secure-json-parse.git",
+      "homepage": "https://github.com/fastify/secure-json-parse#readme",
+      "packageJson": "out/core/node_modules/secure-json-parse/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/secure-json-parse@4.1.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "354dacd69de5070d69b2e4c5598bd1f51d980775422c3ee663160f9da88ebf63"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "version": "7.8.5",
+      "license": "ISC",
+      "repository": "git+https://github.com/npm/node-semver.git",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/semver/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/semver@7.8.5-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+        }
+      ]
+    },
+    {
+      "name": "set-cookie-parser",
+      "version": "3.2.1",
+      "license": "MIT",
+      "repository": "nfriedly/set-cookie-parser",
+      "homepage": "https://github.com/nfriedly/set-cookie-parser",
+      "packageJson": "out/core/node_modules/set-cookie-parser/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/set-cookie-parser@3.2.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "c5c6c5183a789d122f267c405f685037efb87e27fcde28ab1dd7378a2d2f5962"
+        }
+      ]
+    },
+    {
+      "name": "sonic-boom",
+      "version": "4.2.1",
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/sonic-boom.git",
+      "homepage": "https://github.com/pinojs/sonic-boom#readme",
+      "packageJson": "out/core/node_modules/sonic-boom/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/sonic-boom@4.2.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "db5c3795cb080810fed0380bf4d6adef3f81579e8ae3a867d3c2abab2329db9d"
+        }
+      ]
+    },
+    {
+      "name": "split2",
+      "version": "4.2.0",
+      "license": "ISC",
+      "repository": "https://github.com/mcollina/split2.git",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/split2/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/split2@4.2.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "c372ef2fa1dfcb124ed807609751e75e3a009f108c5724916b489288fcb88a0c"
+        }
+      ]
+    },
+    {
+      "name": "tesseract.js",
+      "version": "7.0.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/naptha/tesseract.js.git",
+      "homepage": "https://github.com/naptha/tesseract.js",
+      "packageJson": "out/core/node_modules/tesseract.js/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/tesseract.js@7.0.0-LICENSE.md",
+          "entry": "LICENSE.md",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        }
+      ]
+    },
+    {
+      "name": "tesseract.js-core",
+      "version": "7.0.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/naptha/tesseract.js-core.git",
+      "homepage": "https://github.com/naptha/tesseract.js-core",
+      "packageJson": "out/core/node_modules/tesseract.js-core/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/tesseract.js-core@7.0.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        }
+      ]
+    },
+    {
+      "name": "thread-stream",
+      "version": "4.2.0",
+      "license": "MIT",
+      "repository": "git+https://github.com/mcollina/thread-stream.git",
+      "homepage": "https://github.com/mcollina/thread-stream#readme",
+      "packageJson": "out/core/node_modules/thread-stream/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/thread-stream@4.2.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "47404ffc18f1267832bc0623857871de5a3a93ebb19693f5e1b963af91fab54b"
+        }
+      ]
+    },
+    {
+      "name": "toad-cache",
+      "version": "3.7.4",
+      "license": "MIT",
+      "repository": "git+https://github.com/kibertoad/toad-cache.git",
+      "homepage": "https://github.com/kibertoad/toad-cache",
+      "packageJson": "out/core/node_modules/toad-cache/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/toad-cache@3.7.4-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "644304c533dee96438937c0bdcbb49897d80fd8df3be4573f3c57b9c2ca22587"
+        }
+      ]
+    },
+    {
+      "name": "tr46",
+      "version": "0.0.3",
+      "license": "MIT",
+      "repository": "git+https://github.com/Sebmaster/tr46.js.git",
+      "homepage": "https://github.com/Sebmaster/tr46.js#readme",
+      "packageJson": "out/core/node_modules/tr46/package.json",
+      "licenseFiles": [
+        {
+          "path": "upstream/tr46-MIT.txt",
+          "entry": "upstream/tr46-MIT.txt",
+          "sha256": "499d6d466d064e0460427967a344e2a32fcb86ea8c6cd1a285ec4f1fa03fba67"
+        }
+      ],
+      "licenseSource": "upstream/tr46-MIT.txt"
+    },
+    {
+      "name": "tslib",
+      "version": "1.14.1",
+      "license": "0BSD",
+      "repository": "https://github.com/Microsoft/tslib.git",
+      "homepage": "https://www.typescriptlang.org/",
+      "packageJson": "out/core/node_modules/tslib/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/tslib@1.14.1-LICENSE.txt",
+          "entry": "LICENSE.txt",
+          "sha256": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751"
+        }
+      ]
+    },
+    {
+      "name": "wasm-feature-detect",
+      "version": "1.9.0",
+      "license": "Apache-2.0",
+      "repository": "GoogleChromeLabs/wasm-feature-detect",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/wasm-feature-detect/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/wasm-feature-detect@1.9.0-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "bcf29b4fd3ec2cb5f9d40a0866da446f6da62170d2ccedf4aeca9cf9406dd20c"
+        }
+      ]
+    },
+    {
+      "name": "webidl-conversions",
+      "version": "3.0.1",
+      "license": "BSD-2-Clause",
+      "repository": "jsdom/webidl-conversions",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/webidl-conversions/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/webidl-conversions@3.0.1-LICENSE.md",
+          "entry": "LICENSE.md",
+          "sha256": "a889cc4dbee2ae172c179856b25d75b0b7a5a136e1b97109b9b590b2ff1a879c"
+        }
+      ]
+    },
+    {
+      "name": "whatwg-url",
+      "version": "5.0.0",
+      "license": "MIT",
+      "repository": "jsdom/whatwg-url",
+      "homepage": "",
+      "packageJson": "out/core/node_modules/whatwg-url/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/whatwg-url@5.0.0-LICENSE.txt",
+          "entry": "LICENSE.txt",
+          "sha256": "6b7a1792144374d84dc5ed3655b8bbe2754d06f4f1f64a9fb8b9de2d6f448b85"
+        }
+      ]
+    },
+    {
+      "name": "zlibjs",
+      "version": "0.3.1",
+      "license": "MIT",
+      "repository": "git://github.com/imaya/zlib.js.git",
+      "homepage": "https://github.com/imaya/zlib.js",
+      "packageJson": "out/core/node_modules/zlibjs/package.json",
+      "licenseFiles": [
+        {
+          "path": "licenses/zlibjs@0.3.1-LICENSE",
+          "entry": "LICENSE",
+          "sha256": "131afe3f7bdce1698beb292fb8de1a968de01bce876122a60ef5db230471c866"
+        }
+      ]
+    }
+  ]
+}
