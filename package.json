@@ -10,7 +10,7 @@
     "build:core": "pnpm --filter @studianda/shared build && pnpm --filter @studianda/core build",
     "dev": "pnpm build:core && pnpm --filter @studianda/desktop dev",
     "dev:core": "pnpm --filter @studianda/core dev",
-    "typecheck": "pnpm --filter @studianda/shared build && pnpm --filter @studianda/agent-runtime build && pnpm --filter @studianda/agent-core build && pnpm -r --if-present typecheck",
+    "typecheck": "pnpm --filter @studianda/shared build && pnpm --filter @studianda/agent-runtime build && pnpm --filter @studianda/agent-core build && pnpm --filter @studianda/agent-pi build && pnpm -r --if-present typecheck",
     "verify": "pnpm typecheck && pnpm test && pnpm check:contract && pnpm check:agent-coverage && pnpm check:host && pnpm check:ui && pnpm check:telemetry && pnpm check:governance && pnpm check:legal && pnpm check:agent-terms && pnpm check:license-sources && pnpm build && pnpm eval:answer-contract",
     "check:telemetry": "node scripts/check-telemetry.mjs",
     "check:governance": "node scripts/check-governance.mjs",
