@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""生成 Word 加载项 Ribbon 的两张原创图标：citestyle.png 与 journalabbr.png。
+"""生成 Word 加载项 Ribbon 的两张图标：citestyle.png 与 journalabbr.png。
 
 全部为几何图形绘制；不引用任何第三方图标/字体资源。
 不渲染任何文字（避免字体许可问题），只用矩形、圆角、三角形、线段等基本形状。
@@ -266,7 +266,7 @@ def _write_previews(icons: dict, out_dir: str) -> list:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="生成 Word Ribbon 原创图标")
+    parser = argparse.ArgumentParser(description="生成 Word Ribbon 图标")
     parser.add_argument("--preview", metavar="DIR", default=None,
                         help="额外输出 4x / 16x 自查预览图到该目录")
     args = parser.parse_args()

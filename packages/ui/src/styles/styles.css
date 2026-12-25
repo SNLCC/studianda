@@ -19344,7 +19344,7 @@ body.is-dragging-translation * {
 }
 /* 发送/停止图标按钮：各容器的文字按钮会设置左右 padding（如研究助手胶囊按钮），
    这里用更高优先级固定 28×28 图标位，避免 border-box 下 padding 吃光内容宽度、
-   把内联 SVG 挤成 0 宽。图标全部来自 QaChatPanel 自绘的原创 SVG，不引入外部图标。 */
+   把内联 SVG 挤成 0 宽。图标全部来自 QaChatPanel 自绘 SVG，不引入外部图标。 */
 .kr-qa__send--icon,
 .kr-qa__send.kr-qa__send--icon,
 .kr-qa__btn.kr-qa__send.kr-qa__send--icon {
@@ -29321,7 +29321,7 @@ body:has(.kr-word-picker-window) #root {
 }
 
 /* ==========================================================================
-   v0.1.52：功能区收起 / 原创图标 / 页面设置 / 稿纸分页 / 插图编辑
+   v0.1.52：功能区收起 / 图标 / 页面设置 / 稿纸分页 / 插图编辑
    仍然只在文件末尾追加，不改上面既有规则。
    ========================================================================== */
 
@@ -29367,7 +29367,7 @@ body:has(.kr-word-picker-window) #root {
 }
 /* 收起时页签条仍然吸顶，但高度变小（脚本按实际高度写 --kr-writing-ribbon-height）。 */
 
-/* ---- 页签按钮里的原创图标 ---- */
+/* ---- 页签按钮里的图标 ---- */
 .kr-writing__icon {
   flex: none;
   display: inline-block;
@@ -32973,7 +32973,7 @@ body:has(.kr-word-picker-window) #root {
     max-height: 220px;
   }
 }
-/* 勘读书架式文件区：原创图标、面包屑、右键菜单、拖拽 */
+/* 勘读书架式文件区：图标、面包屑、右键菜单、拖拽 */
 .kr-shelf-shell {
   display: flex;
   align-items: flex-start;

@@ -137,7 +137,7 @@ export function FolderTree({
                   toggle(node.path);
                 }}
               >
-                {/* 原创内联 SVG 折叠箭头，不依赖任何图标字体或第三方素材。 */}
+                {/* 内联 SVG 折叠箭头，不依赖任何图标字体或第三方素材。 */}
                 <svg width="8" height="8" viewBox="0 0 8 8" aria-hidden="true" focusable="false">
                   <path
                     d={isCollapsed ? 'M2.4 1 6 4 2.4 7' : 'M1 2.4 4 6 7 2.4'}

@@ -40,7 +40,7 @@ function assertOriginalInlineIcon(svg: SVGSVGElement): void {
 }
 
 describe('研究助手发送/停止按钮图标', () => {
-  it('空输入时显示原创内联发送图标，发送中切为原创内联停止图标，结束后恢复发送图标', async () => {
+  it('空输入时显示内联发送图标，发送中切为内联停止图标，结束后恢复发送图标', async () => {
     let resolvePrompt: ((value: { ok: boolean; text?: string }) => void) | null = null;
     const adapter = makeAdapter(
       () =>

@@ -132,7 +132,7 @@ export function createDshPluginBundle(input: HandoffInput): DshPluginBundle {
       detail: 'docs/DETAIL.md',
     },
   };
-  // 原创几何图形：圆角底 + 一张翻页纸 + 一个圆点；不使用任何第三方图标库路径。
+  // 几何图形：圆角底 + 一张翻页纸 + 一个圆点；不使用任何第三方图标库路径。
   const icon = [
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Studianda MCP bridge">',
     '  <rect width="64" height="64" rx="14" fill="#4f6f5a"/>',

@@ -263,7 +263,7 @@ describe('WritingView（语义稿纸写作）', () => {
     expect((await screen.findByRole('tab', { name: /总览/ })).getAttribute('aria-selected')).toBe('true');
     const nativeCard = await screen.findByRole('button', { name: '打开稿件：测试稿件' });
     const externalCard = await screen.findByRole('button', { name: '打开 Word 文档：外部示例稿件' });
-    // 原生与外部稿件用同形制的原创毛笔图标 + 不同配色区分，不靠卡片大号文字。
+    // 原生与外部稿件用同形制的毛笔图标 + 不同配色区分，不靠卡片大号文字。
     expect(nativeCard.querySelector('.kr-shelf-icon--writing-native')).toBeTruthy();
     expect(externalCard.querySelector('.kr-shelf-icon--writing-external')).toBeTruthy();
     expect(within(nativeCard).queryByText('原生写作')).toBeNull();

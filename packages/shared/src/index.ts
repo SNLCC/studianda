@@ -711,7 +711,7 @@ export type BookmarkColor =
   | 'amber'
   | 'plum'
   | 'graphite';
-/** 页边书签的原创几何纹样。 */
+/** 页边书签的几何纹样。 */
 export type BookmarkPattern = 'ridge' | 'wave' | 'leaf' | 'star' | 'line' | 'grid';
 
 /**

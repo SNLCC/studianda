@@ -94,7 +94,7 @@ import {
   type AgentPermissionMode
 } from './agent-permissions.js';
 
-/** 原创手绘图标（基础图元，不引用第三方图标库）。 */
+/** 图标（基础图元，不引用第三方图标库）。 */
 function ChatIcon({ name }: { name: 'plus' | 'attach' | 'rename' | 'remove' | 'refresh' | 'send' | 'stop' | 'settings' | 'more' }): JSX.Element {
   const common = {
     fill: 'none',
