@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { filterWebResults, WebSearchRuntime, type RawWebResult, type WebSearchProvider } from '../src/web-search.js';
+import { filterWebResults, sourceQuality, WebSearchRuntime, type RawWebResult, type WebSearchProvider } from '../src/web-search.js';
 
 function raw(url: string, title: string, score = 2, authority = 3): RawWebResult {
   return {
@@ -43,6 +43,16 @@ describe('filterWebResults', () => {
     expect(new Set(filtered.hits.map((hit) => hit.anchorId)).size).toBe(filtered.hits.length);
     const domains = filtered.hits.map((hit) => new URL(hit.url).hostname);
     expect(domains.filter((host) => host === 'paper.test').length).toBeLessThanOrEqual(2);
+  });
+});
+
+describe('sourceQuality', () => {
+  it('only treats listed hosts and their subdomains as official', () => {
+    expect(sourceQuality('https://docs.deepseek.com/pricing')).toBe('official');
+    expect(sourceQuality('https://www.deepseek.ai/')).toBe('official');
+    expect(sourceQuality('https://www.gov.cn/')).toBe('unknown');
+    expect(sourceQuality('https://openai.com/')).toBe('unknown');
+    expect(sourceQuality('https://docs.python.org/3/')).toBe('unknown');
   });
 });
 
@@ -138,4 +148,3 @@ describe('WebSearchRuntime', () => {
   });
 
 });
-

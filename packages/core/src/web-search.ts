@@ -168,11 +168,12 @@ const ACADEMIC_HOSTS = [
   'sciencedirect.com', 'ieee.org', 'acm.org', 'mdpi.com', 'plos.org', 'biorxiv.org',
   'ssrn.com', 'cnki.net', 'wanfangdata.com.cn', 'jstor.org'
 ];
-const OFFICIAL_HOSTS = [
-  'gov.cn', 'gov.uk', 'europa.eu', 'who.int', 'un.org', 'openai.com', 'anthropic.com',
-  'deepseek.com', 'deepseek.ai', 'python.org', 'nodejs.org', 'github.com', 'microsoft.com',
-  'google.com', 'apple.com', 'mozilla.org', 'w3.org'
-];
+/**
+ * “官方来源”的域名后缀启发式偏好，仅用于排序和充分性提示；
+ * 不代表对内容权威性的验证，也不是网络访问白名单。
+ * 政府及政府间组织、境外机构域名不在此列，仅保留境内厂商 DeepSeek 的域名。
+ */
+const OFFICIAL_HOSTS = ['deepseek.com', 'deepseek.ai'];
 const MEDIA_HOSTS = [
   'xinhuanet.com', 'news.cn', 'people.com.cn', 'thepaper.cn', 'caixin.com', 'reuters.com',
   'bloomberg.com', 'bbc.com', 'nytimes.com', 'wsj.com', 'ft.com', 'techcrunch.com',
@@ -185,7 +186,6 @@ export function sourceQuality(url: string): SourceQuality {
   if (!host) return 'unknown';
   if (ACADEMIC.test(host) || ACADEMIC_HOSTS.some((item) => host === item || host.endsWith('.' + item))) return 'academic';
   if (OFFICIAL_HOSTS.some((item) => host === item || host.endsWith('.' + item))) return 'official';
-  if (/^(docs|developer|api-docs|help|support)\./.test(host)) return 'official';
   if (MEDIA_HOSTS.some((item) => host === item || host.endsWith('.' + item))) return 'media';
   if (COMMUNITY_HOSTS.some((item) => host === item || host.endsWith('.' + item))) return 'community';
   return 'unknown';
