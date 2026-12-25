@@ -71,6 +71,13 @@ jobs:
           node-version: 24
           cache: pnpm
 
+      # 打包末尾会调用 audit-legal-completeness.mjs，用 Python/fontTools 读取 woff2 的
+      # name 表并用 brotli 解压 WOFF2；release runner 不像 CI 那样预装这两个包，必须显式安装。
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check fonttools brotli
+
       # 复用 Electron / electron-builder 的下载缓存，避免每次重下几十 MB 的 Electron 与 NSIS 工具。
       # windows-latest 上 %LOCALAPPDATA% 即 ~/AppData/Local；YAML 不会展开 %VAR%，这里用 ~ 展开。
       - name: 缓存 Electron 与 electron-builder 下载
