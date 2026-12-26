@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import type { ApiClient } from '@studianda/api-client';
 import type { RuntimeAdapter } from '@studianda/host';
 import type { ModelApiType, ModelCatalogRecord, WebSearchConfigRecord } from '@studianda/shared';
@@ -58,6 +58,9 @@ describe('WebSearchSettingsPanel 服务商与高级模式', () => {
       ['deepseek', 'DeepSeek'], ['tavily', 'Tavily'], ['mimo', 'MiMo']
     ]);
     await waitFor(() => expect((screen.getByRole('checkbox', { name: /开启高级模式：由 DeepSeek 在服务端联网/ }) as HTMLInputElement).disabled).toBe(false));
+    const advancedLabel = screen.getByRole('checkbox', { name: /开启高级模式：由 DeepSeek 在服务端联网/ }).closest('label');
+    expect(within(advancedLabel as HTMLElement).getByRole('img', { name: '实验性功能' }).textContent).toBe('实验');
+    expect(advancedLabel?.textContent).not.toContain('（实验）');
     expect(screen.queryByRole('checkbox', { name: /MiMo 在服务端联网/ })).toBeNull();
     expect(screen.queryByText(/内置助手（PI）联网方式/)).toBeNull();
     expect(screen.queryByText(/普通模式 \/ 其他 AI 应用 MCP/)).toBeNull();

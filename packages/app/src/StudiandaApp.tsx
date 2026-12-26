@@ -152,6 +152,7 @@ import {
   BookmarksPanel,
   BrandMark,
   DocumentList,
+  ExperimentalMark,
   HealthCard,
   LibraryFilters,
   NotesPanel,
@@ -596,13 +597,14 @@ function LibrarySidebar({
         type="button"
         className={`kr-app-sidebar__nav${showWritingStudio ? ' is-active' : ''}`}
         onClick={onWritingStudio}
-        title="写作台：稿件写作、知识库与独立笔记"
+        title="写作台（实验性）：稿件写作、知识库与独立笔记"
       >
         <span className="kr-app-sidebar__nav-main">
           <span className="kr-app-sidebar__nav-icon">
             <SidebarNavIcon name="writing" />
           </span>
           <span className="kr-app-sidebar__nav-label">写作台</span>
+          <ExperimentalMark size={17} />
         </span>
       </button>
       <button

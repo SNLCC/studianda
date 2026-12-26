@@ -6,6 +6,7 @@
  * 不是写作台的子页面。
  */
 import type { JSX } from 'react';
+import { ExperimentalMark } from '@studianda/ui';
 
 export type WritingStudioTab = 'writing' | 'structure' | 'notes';
 
@@ -27,7 +28,10 @@ export interface WritingStudioTabsProps {
 export function WritingStudioTabs({ active, onSelect }: WritingStudioTabsProps): JSX.Element {
   return (
     <nav className="kr-studio-tabs" role="tablist" aria-label="写作台">
-      <span className="kr-studio-tabs__title">写作台</span>
+      <span className="kr-studio-tabs__title">
+        写作台
+        <ExperimentalMark size={20} />
+      </span>
       {WRITING_STUDIO_TABS.map((tab) => (
         <button
           key={tab.id}

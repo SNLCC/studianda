@@ -9,7 +9,7 @@ import type {
 } from '@studianda/shared';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useEffect, useLayoutEffect, useRef, useState, type JSX, type RefObject } from 'react';
-import { onHostKeyDown } from '@studianda/ui';
+import { ExperimentalMark, onHostKeyDown } from '@studianda/ui';
 import { HintMark } from './Hint.js';
 import { copyPlainText } from './clipboard.js';
 import { SettingsFeedbackProvider, useSettingsFeedback } from './SettingsFeedback.js';
@@ -138,15 +138,19 @@ function formatBytes(bytes: number): string {
 function SectionHeading({
   title,
   hint,
-  note
+  note,
+  experimental = false
 }: {
   title: string;
   hint?: string;
   note?: string;
+  /** 确有实验性质的分区标题旁显示「实验」朱印。 */
+  experimental?: boolean;
 }): JSX.Element {
   return (
     <div className="kr-settings__section-head">
       <h2>{title}</h2>
+      {experimental ? <ExperimentalMark /> : null}
       {note ? <span className="kr-settings__section-note">{note}</span> : null}
       {hint ? <HintMark text={hint} /> : null}
     </div>
@@ -155,7 +159,7 @@ function SectionHeading({
 
 const SETTINGS_NAV: Array<{
   group: string;
-  items: Array<{ label: string; target: string }>;
+  items: Array<{ label: string; target: string; experimental?: boolean }>;
 }> = [
   {
     group: '阅读与显示',
@@ -176,7 +180,7 @@ const SETTINGS_NAV: Array<{
   },
   {
     group: '写作与排版',
-    items: [{ label: 'Word 集成', target: 'Word 集成' }]
+    items: [{ label: 'Word 集成', target: 'Word 集成', experimental: true }]
   },
   {
     group: '数据与更新',
@@ -271,7 +275,10 @@ function SettingsSectionsNav({
               aria-current={activeSection === item.target ? 'page' : undefined}
               onClick={() => selectSection(item.target)}
             >
-              {item.label}
+              <span className="kr-settings__nav-main">
+                {item.label}
+                {item.experimental ? <ExperimentalMark size={17} /> : null}
+              </span>
             </button>
           ))}
         </div>
@@ -1510,6 +1517,7 @@ function SettingsViewContent({
       <section className="kr-settings__section">
         <SectionHeading
           title="Word 集成"
+          experimental
           hint="本机宏模板（VBA，实验性）默认不安装；只有你在本页明确启用后，才会写入 Word 的启动目录并在应用启动时同步更新。"
         />
         <WordAddinSettingsPanel adapter={adapter} />

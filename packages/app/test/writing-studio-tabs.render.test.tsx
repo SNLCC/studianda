@@ -13,6 +13,11 @@ describe('WritingStudioTabs（写作台子页签）', () => {
     render(<WritingStudioTabs active="writing" onSelect={vi.fn()} />);
     const nav = screen.getByRole('tablist', { name: '写作台' });
     expect(within(nav).getByText('写作台')).toBeTruthy();
+    // 整个写作台都标实验：页签标题旁有一枚朱印，三个子页签共用这个入口。
+    const mark = within(nav).getByRole('img', { name: '实验性功能' });
+    expect(mark.textContent).toBe('实验');
+    expect(mark.closest('.kr-studio-tabs__title')?.textContent).toContain('写作台');
+    expect(mark.getAttribute('title')).toContain('实验性功能');
     expect(WRITING_STUDIO_TABS.map((tab) => tab.label)).toEqual(['写作', '知识库', '独立笔记']);
     const tabs = within(nav).getAllByRole('tab');
     expect(tabs.map((tab) => tab.textContent)).toEqual(['写作', '知识库', '独立笔记']);

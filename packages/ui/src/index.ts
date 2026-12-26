@@ -15,6 +15,13 @@ export { StructurePanel, type StructurePanelProps } from './StructurePanel.js';
 export { HealthCard, type HealthCardProps, type HealthState } from './HealthCard.js';
 export { BrandMark } from './BrandMark.js';
 export {
+  ExperimentalMark,
+  EXPERIMENTAL_MARK_LABEL,
+  EXPERIMENTAL_MARK_TEXT,
+  EXPERIMENTAL_MARK_TITLE,
+  type ExperimentalMarkProps
+} from './ExperimentalMark.js';
+export {
   DocumentList,
   type DocumentListProps,
   type DocumentReorderTarget,

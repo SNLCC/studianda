@@ -11,6 +11,7 @@ import {
 } from '@studianda/shared';
 import { notifyWebSearchConfigChanged } from './web-search-events.js';
 import { getActiveChatModelProfileId, subscribeActiveChatModelProfileId } from './chat-model-selection.js';
+import { ExperimentalMark } from '@studianda/ui';
 
 type NativeProvider = 'deepseek' | 'mimo';
 
@@ -242,7 +243,9 @@ export function WebSearchSettingsPanel({ api, adapter }: { api: ApiClient; adapt
               checked={native}
               onChange={(event) => setNative(event.target.checked)}
             />
-            <span>开启高级模式：由 {providerLabel} 在服务端联网（实验）</span>
+            <span>
+              开启高级模式：由 {providerLabel} 在服务端联网 <ExperimentalMark size={20} />
+            </span>
           </label>
           {chatModel === undefined ? (
             <p className="kr-muted">正在读取当前会话模型…</p>
